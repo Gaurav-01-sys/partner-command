@@ -1,0 +1,85 @@
+cert_id,partner_id,partner_name,certification_name,issued_date,expiry_date,status,issuing_body,exam_id
+CERT-29536,PRT-1000,Nexus Analytics,Azure Database Administrator Associate,2023-12-09,2025-12-08,Valid,Microsoft,AZ-104
+CERT-58393,PRT-1000,Nexus Analytics,Azure Solutions Architect Expert,2024-05-04,2026-05-04,Valid,Microsoft,AZ-305
+CERT-26704,PRT-1000,Nexus Analytics,Azure Data Engineer Associate,2023-03-17,2025-03-16,Expiring Soon,Microsoft,AZ-104
+CERT-57795,PRT-1000,Nexus Analytics,Cybersecurity Architect Expert,2022-11-12,2024-11-11,Expired,Microsoft,AZ-104
+CERT-83385,PRT-1001,CloudBridge Consulting,Microsoft 365 Certified: Enterprise Administrator,2022-12-29,2024-12-28,Expired,Microsoft,AZ-900
+CERT-30257,PRT-1001,CloudBridge Consulting,Cybersecurity Architect Expert,2023-09-28,2025-09-27,Valid,Microsoft,AZ-400
+CERT-33206,PRT-1001,CloudBridge Consulting,Azure Data Engineer Associate,2022-06-16,2024-06-15,Expired,Microsoft,AZ-900
+CERT-53540,PRT-1002,DataPeak Solutions,Azure AI Engineer Associate,2024-01-25,2026-01-24,Valid,Microsoft,AZ-900
+CERT-24168,PRT-1003,Vertex Systems,Power Platform Solution Architect,2024-03-17,2026-03-17,Valid,Microsoft,AZ-900
+CERT-71694,PRT-1003,Vertex Systems,Azure AI Engineer Associate,2022-02-09,2024-02-09,Expired,Microsoft,AZ-400
+CERT-39831,PRT-1004,Pinnacle Tech,Data Analyst Associate,2022-11-09,2024-11-08,Expired,Microsoft,AZ-400
+CERT-96511,PRT-1004,Pinnacle Tech,Security Operations Analyst Associate,2022-01-25,2024-01-25,Expired,Microsoft,AZ-400
+CERT-56025,PRT-1005,Axiom Cloud,Security Operations Analyst Associate,2022-10-13,2024-10-12,Expired,Microsoft,AZ-900
+CERT-80282,PRT-1005,Axiom Cloud,Power Platform Solution Architect,2023-11-27,2025-11-26,Valid,Microsoft,AZ-700
+CERT-25118,PRT-1005,Axiom Cloud,Azure Data Engineer Associate,2022-01-29,2024-01-29,Expired,Microsoft,AZ-500
+CERT-86099,PRT-1005,Axiom Cloud,Azure DevOps Engineer Expert,2022-07-02,2024-07-01,Expired,Microsoft,AZ-500
+CERT-66959,PRT-1006,Quantum Leap IT,Azure Data Engineer Associate,2023-09-03,2025-09-02,Valid,Microsoft,AZ-700
+CERT-85574,PRT-1007,SkyNet Integrations,Azure DevOps Engineer Expert,2023-01-30,2025-01-29,Expiring Soon,Microsoft,AZ-400
+CERT-15817,PRT-1007,SkyNet Integrations,Azure Database Administrator Associate,2022-09-18,2024-09-17,Expired,Microsoft,AZ-900
+CERT-78146,PRT-1007,SkyNet Integrations,Azure Data Engineer Associate,2022-01-02,2024-01-02,Expired,Microsoft,AZ-400
+CERT-51145,PRT-1008,BluePath Partners,Azure DevOps Engineer Expert,2023-10-01,2025-09-30,Valid,Microsoft,AZ-204
+CERT-49363,PRT-1008,BluePath Partners,Azure Data Engineer Associate,2024-01-08,2026-01-07,Valid,Microsoft,AZ-500
+CERT-63528,PRT-1008,BluePath Partners,Security Operations Analyst Associate,2023-11-14,2025-11-13,Valid,Microsoft,AZ-700
+CERT-97153,PRT-1009,Elevate Digital,Power Platform Solution Architect,2023-03-07,2025-03-06,Expiring Soon,Microsoft,AZ-900
+CERT-32810,PRT-1009,Elevate Digital,Azure Database Administrator Associate,2023-11-25,2025-11-24,Valid,Microsoft,AZ-500
+CERT-81819,PRT-1009,Elevate Digital,Azure AI Engineer Associate,2023-02-20,2025-02-19,Expiring Soon,Microsoft,AZ-104
+CERT-47606,PRT-1009,Elevate Digital,Azure Data Engineer Associate,2022-11-08,2024-11-07,Expired,Microsoft,AZ-400
+CERT-98555,PRT-1010,TrueNorth Technologies,Cybersecurity Architect Expert,2023-03-29,2025-03-28,Expiring Soon,Microsoft,AZ-400
+CERT-72021,PRT-1010,TrueNorth Technologies,Security Operations Analyst Associate,2023-06-08,2025-06-07,Valid,Microsoft,AZ-305
+CERT-21114,PRT-1010,TrueNorth Technologies,Data Analyst Associate,2023-11-06,2025-11-05,Valid,Microsoft,AZ-500
+CERT-97012,PRT-1010,TrueNorth Technologies,Microsoft 365 Certified: Enterprise Administrator,2023-06-12,2025-06-11,Valid,Microsoft,AZ-700
+CERT-50687,PRT-1011,Meridian Data,Microsoft 365 Certified: Enterprise Administrator,2023-11-20,2025-11-19,Valid,Microsoft,AZ-400
+CERT-42092,PRT-1012,CoreEdge Solutions,Azure AI Engineer Associate,2022-02-17,2024-02-17,Expired,Microsoft,AZ-204
+CERT-19545,PRT-1012,CoreEdge Solutions,Azure Solutions Architect Expert,2023-09-18,2025-09-17,Valid,Microsoft,AZ-204
+CERT-41979,PRT-1013,Synapse Consulting,Cybersecurity Architect Expert,2023-02-14,2025-02-13,Expiring Soon,Microsoft,AZ-305
+CERT-10726,PRT-1013,Synapse Consulting,Microsoft 365 Certified: Enterprise Administrator,2023-11-03,2025-11-02,Valid,Microsoft,AZ-204
+CERT-65724,PRT-1013,Synapse Consulting,Azure DevOps Engineer Expert,2024-03-08,2026-03-08,Valid,Microsoft,AZ-400
+CERT-77889,PRT-1013,Synapse Consulting,Azure Database Administrator Associate,2022-06-30,2024-06-29,Expired,Microsoft,AZ-204
+CERT-25906,PRT-1014,Horizon AI,Azure Database Administrator Associate,2022-09-13,2024-09-12,Expired,Microsoft,AZ-204
+CERT-88047,PRT-1015,Catalyst Cloud,Data Analyst Associate,2023-07-27,2025-07-26,Valid,Microsoft,AZ-700
+CERT-68008,PRT-1015,Catalyst Cloud,Azure Database Administrator Associate,2024-02-13,2026-02-12,Valid,Microsoft,AZ-900
+CERT-42406,PRT-1016,Apex Innovations,Azure AI Engineer Associate,2024-02-09,2026-02-08,Valid,Microsoft,AZ-500
+CERT-78327,PRT-1016,Apex Innovations,Data Analyst Associate,2024-02-24,2026-02-23,Valid,Microsoft,AZ-204
+CERT-41358,PRT-1016,Apex Innovations,Azure Database Administrator Associate,2023-10-04,2025-10-03,Valid,Microsoft,AZ-500
+CERT-20155,PRT-1016,Apex Innovations,Cybersecurity Architect Expert,2023-03-27,2025-03-26,Expiring Soon,Microsoft,AZ-500
+CERT-80798,PRT-1017,Luminary Tech,Power Platform Solution Architect,2022-11-24,2024-11-23,Expired,Microsoft,AZ-204
+CERT-29769,PRT-1017,Luminary Tech,Security Operations Analyst Associate,2022-05-22,2024-05-21,Expired,Microsoft,AZ-400
+CERT-53369,PRT-1018,Stellar Systems,Azure AI Engineer Associate,2023-02-22,2025-02-21,Expiring Soon,Microsoft,AZ-204
+CERT-18161,PRT-1018,Stellar Systems,Microsoft 365 Certified: Enterprise Administrator,2023-03-02,2025-03-01,Expiring Soon,Microsoft,AZ-400
+CERT-65069,PRT-1018,Stellar Systems,Azure Data Engineer Associate,2024-05-02,2026-05-02,Valid,Microsoft,AZ-900
+CERT-86556,PRT-1018,Stellar Systems,Azure Database Administrator Associate,2024-02-28,2026-02-27,Valid,Microsoft,AZ-104
+CERT-61116,PRT-1019,Vanguard IT,Data Analyst Associate,2024-02-11,2026-02-10,Valid,Microsoft,AZ-900
+CERT-81582,PRT-1019,Vanguard IT,Azure Solutions Architect Expert,2023-07-06,2025-07-05,Valid,Microsoft,AZ-400
+CERT-38760,PRT-1019,Vanguard IT,Security Operations Analyst Associate,2023-05-15,2025-05-14,Valid,Microsoft,AZ-500
+CERT-73654,PRT-1019,Vanguard IT,Azure AI Engineer Associate,2023-03-23,2025-03-22,Expiring Soon,Microsoft,AZ-104
+CERT-26728,PRT-1020,Orbit Partners,Security Operations Analyst Associate,2023-04-24,2025-04-23,Valid,Microsoft,AZ-104
+CERT-87580,PRT-1020,Orbit Partners,Azure DevOps Engineer Expert,2023-02-08,2025-02-07,Expiring Soon,Microsoft,AZ-104
+CERT-94246,PRT-1020,Orbit Partners,Azure AI Engineer Associate,2022-03-27,2024-03-26,Expired,Microsoft,AZ-900
+CERT-70515,PRT-1020,Orbit Partners,Azure Database Administrator Associate,2022-05-19,2024-05-18,Expired,Microsoft,AZ-305
+CERT-52906,PRT-1021,Zenith Solutions,Power Platform Solution Architect,2023-01-24,2025-01-23,Expiring Soon,Microsoft,AZ-400
+CERT-65255,PRT-1022,Prism Analytics,Security Operations Analyst Associate,2024-02-10,2026-02-09,Valid,Microsoft,AZ-500
+CERT-20735,PRT-1022,Prism Analytics,Cybersecurity Architect Expert,2024-05-04,2026-05-04,Valid,Microsoft,AZ-204
+CERT-80702,PRT-1022,Prism Analytics,Azure DevOps Engineer Expert,2022-01-20,2024-01-20,Expired,Microsoft,AZ-104
+CERT-39389,PRT-1022,Prism Analytics,Azure AI Engineer Associate,2022-12-25,2024-12-24,Expired,Microsoft,AZ-204
+CERT-36130,PRT-1023,Insight Bridge,Azure Solutions Architect Expert,2022-09-11,2024-09-10,Expired,Microsoft,AZ-104
+CERT-97747,PRT-1024,Fusion Data,Microsoft 365 Certified: Enterprise Administrator,2023-04-30,2025-04-29,Valid,Microsoft,AZ-204
+CERT-38569,PRT-1024,Fusion Data,Azure AI Engineer Associate,2023-08-01,2025-07-31,Valid,Microsoft,AZ-204
+CERT-31465,PRT-1025,Matrix Cloud,Security Operations Analyst Associate,2024-03-07,2026-03-07,Valid,Microsoft,AZ-500
+CERT-85849,PRT-1025,Matrix Cloud,Azure AI Engineer Associate,2022-04-21,2024-04-20,Expired,Microsoft,AZ-104
+CERT-85470,PRT-1025,Matrix Cloud,Azure Data Engineer Associate,2022-11-16,2024-11-15,Expired,Microsoft,AZ-900
+CERT-49529,PRT-1026,Clarity Systems,Microsoft 365 Certified: Enterprise Administrator,2023-12-15,2025-12-14,Valid,Microsoft,AZ-204
+CERT-84177,PRT-1026,Clarity Systems,Azure Data Engineer Associate,2024-03-26,2026-03-26,Valid,Microsoft,AZ-104
+CERT-79827,PRT-1026,Clarity Systems,Cybersecurity Architect Expert,2022-12-22,2024-12-21,Expired,Microsoft,AZ-900
+CERT-58571,PRT-1026,Clarity Systems,Azure Solutions Architect Expert,2023-11-09,2025-11-08,Valid,Microsoft,AZ-204
+CERT-66822,PRT-1027,Nexgen Consulting,Azure Solutions Architect Expert,2022-04-19,2024-04-18,Expired,Microsoft,AZ-700
+CERT-70258,PRT-1027,Nexgen Consulting,Azure DevOps Engineer Expert,2023-10-13,2025-10-12,Valid,Microsoft,AZ-305
+CERT-33086,PRT-1027,Nexgen Consulting,Data Analyst Associate,2023-03-22,2025-03-21,Expiring Soon,Microsoft,AZ-500
+CERT-42177,PRT-1028,Pulse Technologies,Data Analyst Associate,2024-05-22,2026-05-22,Valid,Microsoft,AZ-204
+CERT-69087,PRT-1028,Pulse Technologies,Azure DevOps Engineer Expert,2022-10-13,2024-10-12,Expired,Microsoft,AZ-400
+CERT-70910,PRT-1028,Pulse Technologies,Power Platform Solution Architect,2024-02-08,2026-02-07,Valid,Microsoft,AZ-900
+CERT-13761,PRT-1028,Pulse Technologies,Azure AI Engineer Associate,2022-12-11,2024-12-10,Expired,Microsoft,AZ-204
+CERT-43862,PRT-1029,Dynamic Edge,Azure AI Engineer Associate,2022-12-30,2024-12-29,Expired,Microsoft,AZ-700
+CERT-88139,PRT-1029,Dynamic Edge,Data Analyst Associate,2022-10-14,2024-10-13,Expired,Microsoft,AZ-500
+CERT-11330,PRT-1029,Dynamic Edge,Microsoft 365 Certified: Enterprise Administrator,2023-07-24,2025-07-23,Valid,Microsoft,AZ-400

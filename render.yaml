@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: partner-command-center
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn dash_app:server --workers 2 --timeout 120 --bind 0.0.0.0:$PORT
+    plan: free
+    envVars:
+      - key: NVIDIA_API_KEY
+        sync: false          # set manually in Render dashboard
+      - key: NVIDIA_API_BASE
+        value: https://integrate.api.nvidia.com/v1
+      - key: NVIDIA_MODEL
+        value: minimaxai/minimax-m2.7
+      - key: NVIDIA_FALLBACK_MODEL
+        value: nvidia/llama-3.3-nemotron-super-49b-v1.5
+      - key: PYTHON_VERSION
+        value: "3.11.0"

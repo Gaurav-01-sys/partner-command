@@ -1,0 +1,13 @@
+model_name,schema,status,last_run_at,duration_seconds,rows_affected,tests_passed,tests_failed,materialization,source_freshness
+stg_microsoft__partners,stg,success,2024-12-13,134,17435,8,1,table,Pass
+stg_microsoft__deals,stg,success,2024-11-25,102,8764,6,2,ephemeral,Pass
+stg_microsoft__certifications,stg,success,2024-12-09,28,11727,12,2,table,Error
+stg_databricks__usage,stg,success,2024-12-03,34,6207,5,2,table,Error
+int_partner_activity,int,success,2024-12-12,114,34312,3,2,ephemeral,Pass
+int_deal_pipeline,int,success,2024-12-31,127,25084,12,0,ephemeral,Pass
+fct_partner_revenue,fct,error,2024-11-17,126,15337,4,1,ephemeral,Warn
+fct_deal_summary,fct,success,2024-11-13,5,46574,3,2,table,Error
+dim_partners,dim,success,2024-11-01,100,42996,8,1,view,Pass
+dim_certifications,dim,success,2024-11-10,113,42801,7,2,ephemeral,Error
+mart_partner_health,mart,skipped,2024-11-24,160,18159,9,0,ephemeral,Error
+mart_pipeline_overview,mart,success,2024-12-21,146,31719,11,2,ephemeral,Warn

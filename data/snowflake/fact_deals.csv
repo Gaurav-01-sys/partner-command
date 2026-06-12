@@ -1,0 +1,121 @@
+deal_id,partner_id,partner_name,deal_name,stage,solution_area,deal_value_usd,co_sell,created_date,estimated_close_date,deal_owner,region,revenue_recognized,days_to_close,pipeline_weight,weighted_value
+DEAL-5000,PRT-1002,DataPeak Solutions,Data Platform - DataPeak S,Qualification,Modern Work,1458312,No,2024-02-21,2024-07-25,Diana Müller,LATAM,0,70,0.15,218747.0
+DEAL-5001,PRT-1014,Horizon AI,Cloud Migration - Horizon AI,Closed-Won,Azure Infrastructure,1460782,Yes,2023-04-06,2023-07-20,Carlos Rivera,LATAM,1460782,70,1.0,1460782.0
+DEAL-5002,PRT-1021,Zenith Solutions,Data Platform - Zenith Sol,Negotiation,Security,902346,No,2024-04-29,2024-10-17,Carlos Rivera,EMEA,0,70,0.65,586525.0
+DEAL-5003,PRT-1022,Prism Analytics,Cloud Migration - Prism Anal,Proposal,Data & AI,1522642,Yes,2023-11-10,2024-02-12,Carlos Rivera,EMEA,0,70,0.35,532925.0
+DEAL-5004,PRT-1003,Vertex Systems,Cloud Migration - Vertex Sys,Closed-Won,Azure Infrastructure,589861,No,2023-07-09,2023-09-26,Alice Kim,ANZ,589861,70,1.0,589861.0
+DEAL-5005,PRT-1026,Clarity Systems,Cloud Migration - Clarity Sy,Qualification,Security,39671,Yes,2023-08-21,2023-12-21,Carlos Rivera,ANZ,0,70,0.15,5951.0
+DEAL-5006,PRT-1001,CloudBridge Consulting,Cloud Migration - CloudBridg,Closed-Lost,Azure Infrastructure,225141,Yes,2024-07-20,2024-11-01,Ethan Ng,EMEA,0,70,0.0,0.0
+DEAL-5007,PRT-1009,Elevate Digital,Cloud Migration - Elevate Di,Proposal,Data & AI,539485,No,2024-03-27,2024-07-22,Alice Kim,LATAM,0,70,0.35,188820.0
+DEAL-5008,PRT-1026,Clarity Systems,Data Platform - Clarity Sy,Prospect,Data & AI,328194,Yes,2024-05-18,2024-07-05,Ethan Ng,ANZ,0,70,0.05,16410.0
+DEAL-5009,PRT-1009,Elevate Digital,Data Platform - Elevate Di,Prospect,Azure Infrastructure,1281540,Yes,2023-09-12,2023-11-11,Ethan Ng,LATAM,0,70,0.05,64077.0
+DEAL-5010,PRT-1012,CoreEdge Solutions,Data Platform - CoreEdge S,Proposal,Azure Infrastructure,650428,Yes,2024-03-29,2024-07-13,Ethan Ng,ANZ,0,70,0.35,227650.0
+DEAL-5011,PRT-1023,Insight Bridge,AI Modernization - Insight Br,Prospect,Data & AI,339372,Yes,2023-08-01,2023-10-24,Bob Patel,EMEA,0,70,0.05,16969.0
+DEAL-5012,PRT-1017,Luminary Tech,Security Overhaul - Luminary T,Prospect,Business Applications,995477,No,2023-01-03,2023-05-17,Alice Kim,LATAM,0,70,0.05,49774.0
+DEAL-5013,PRT-1007,SkyNet Integrations,Digital Transformation - SkyNet Int,Qualification,Modern Work,1947581,No,2023-10-17,2024-03-11,Ethan Ng,North America,0,70,0.15,292137.0
+DEAL-5014,PRT-1021,Zenith Solutions,Digital Transformation - Zenith Sol,Closed-Won,Business Applications,481459,Yes,2023-07-22,2023-12-07,Carlos Rivera,EMEA,481459,70,1.0,481459.0
+DEAL-5015,PRT-1026,Clarity Systems,AI Modernization - Clarity Sy,Prospect,Business Applications,1580678,No,2023-03-03,2023-05-14,Diana Müller,ANZ,0,70,0.05,79034.0
+DEAL-5016,PRT-1003,Vertex Systems,AI Modernization - Vertex Sys,Proposal,Business Applications,1142423,No,2023-11-08,2024-03-20,Diana Müller,ANZ,0,70,0.35,399848.0
+DEAL-5017,PRT-1002,DataPeak Solutions,Data Platform - DataPeak S,Negotiation,Security,64242,Yes,2024-03-18,2024-07-08,Bob Patel,LATAM,0,70,0.65,41757.0
+DEAL-5018,PRT-1021,Zenith Solutions,Digital Transformation - Zenith Sol,Closed-Won,Security,1218477,Yes,2024-08-12,2025-02-08,Bob Patel,EMEA,1218477,70,1.0,1218477.0
+DEAL-5019,PRT-1015,Catalyst Cloud,Cloud Migration - Catalyst C,Proposal,Business Applications,924117,No,2024-03-28,2024-07-07,Alice Kim,LATAM,0,70,0.35,323441.0
+DEAL-5020,PRT-1015,Catalyst Cloud,Digital Transformation - Catalyst C,Qualification,Modern Work,701648,No,2023-12-08,2024-03-29,Diana Müller,LATAM,0,70,0.15,105247.0
+DEAL-5021,PRT-1009,Elevate Digital,Digital Transformation - Elevate Di,Negotiation,Azure Infrastructure,194674,No,2024-02-15,2024-08-03,Carlos Rivera,LATAM,0,70,0.65,126538.0
+DEAL-5022,PRT-1010,TrueNorth Technologies,Digital Transformation - TrueNorth ,Prospect,Business Applications,978834,No,2024-02-18,2024-07-28,Alice Kim,LATAM,0,70,0.05,48942.0
+DEAL-5023,PRT-1006,Quantum Leap IT,Security Overhaul - Quantum Le,Proposal,Data & AI,436892,No,2024-09-29,2025-03-05,Ethan Ng,LATAM,0,70,0.35,152912.0
+DEAL-5024,PRT-1004,Pinnacle Tech,Digital Transformation - Pinnacle T,Closed-Lost,Data & AI,1331252,Yes,2024-03-24,2024-08-25,Bob Patel,North America,0,70,0.0,0.0
+DEAL-5025,PRT-1009,Elevate Digital,Digital Transformation - Elevate Di,Negotiation,Modern Work,1774555,Yes,2024-07-19,2024-11-30,Diana Müller,LATAM,0,70,0.65,1153461.0
+DEAL-5026,PRT-1003,Vertex Systems,AI Modernization - Vertex Sys,Negotiation,Business Applications,1489355,No,2023-06-07,2023-11-11,Diana Müller,ANZ,0,70,0.65,968081.0
+DEAL-5027,PRT-1026,Clarity Systems,Security Overhaul - Clarity Sy,Proposal,Business Applications,313336,No,2024-04-28,2024-07-29,Bob Patel,ANZ,0,70,0.35,109668.0
+DEAL-5028,PRT-1029,Dynamic Edge,AI Modernization - Dynamic Ed,Negotiation,Azure Infrastructure,722770,No,2023-05-20,2023-07-06,Alice Kim,LATAM,0,70,0.65,469800.0
+DEAL-5029,PRT-1009,Elevate Digital,Security Overhaul - Elevate Di,Closed-Won,Modern Work,946477,No,2024-08-24,2025-02-18,Carlos Rivera,LATAM,946477,70,1.0,946477.0
+DEAL-5030,PRT-1010,TrueNorth Technologies,Security Overhaul - TrueNorth ,Negotiation,Security,1833686,Yes,2024-07-10,2024-11-13,Bob Patel,LATAM,0,70,0.65,1191896.0
+DEAL-5031,PRT-1018,Stellar Systems,AI Modernization - Stellar Sy,Proposal,Azure Infrastructure,1488970,No,2024-02-25,2024-04-06,Diana Müller,APAC,0,70,0.35,521139.0
+DEAL-5032,PRT-1021,Zenith Solutions,Digital Transformation - Zenith Sol,Closed-Won,Modern Work,1063380,No,2023-06-05,2023-11-08,Alice Kim,EMEA,1063380,70,1.0,1063380.0
+DEAL-5033,PRT-1027,Nexgen Consulting,Security Overhaul - Nexgen Con,Closed-Won,Data & AI,1525074,Yes,2023-04-13,2023-09-24,Diana Müller,ANZ,1525074,70,1.0,1525074.0
+DEAL-5034,PRT-1027,Nexgen Consulting,Security Overhaul - Nexgen Con,Negotiation,Security,720014,No,2023-06-08,2023-07-27,Alice Kim,ANZ,0,70,0.65,468009.0
+DEAL-5035,PRT-1027,Nexgen Consulting,AI Modernization - Nexgen Con,Qualification,Azure Infrastructure,1839519,Yes,2024-06-30,2024-11-04,Ethan Ng,ANZ,0,70,0.15,275928.0
+DEAL-5036,PRT-1002,DataPeak Solutions,Digital Transformation - DataPeak S,Qualification,Azure Infrastructure,216450,Yes,2023-10-22,2024-01-18,Diana Müller,LATAM,0,70,0.15,32468.0
+DEAL-5037,PRT-1005,Axiom Cloud,AI Modernization - Axiom Clou,Negotiation,Data & AI,625236,No,2023-01-30,2023-03-12,Carlos Rivera,EMEA,0,70,0.65,406403.0
+DEAL-5038,PRT-1013,Synapse Consulting,Data Platform - Synapse Co,Prospect,Modern Work,366481,Yes,2024-06-27,2024-11-09,Alice Kim,APAC,0,70,0.05,18324.0
+DEAL-5039,PRT-1019,Vanguard IT,Security Overhaul - Vanguard I,Closed-Won,Business Applications,310139,Yes,2024-09-26,2024-12-26,Diana Müller,EMEA,310139,70,1.0,310139.0
+DEAL-5040,PRT-1020,Orbit Partners,Security Overhaul - Orbit Part,Qualification,Security,1431053,Yes,2023-09-19,2023-10-21,Alice Kim,ANZ,0,70,0.15,214658.0
+DEAL-5041,PRT-1014,Horizon AI,Security Overhaul - Horizon AI,Closed-Lost,Security,968054,No,2024-08-24,2024-12-08,Bob Patel,LATAM,0,70,0.0,0.0
+DEAL-5042,PRT-1012,CoreEdge Solutions,Security Overhaul - CoreEdge S,Closed-Won,Business Applications,762791,No,2023-04-20,2023-07-19,Carlos Rivera,ANZ,762791,70,1.0,762791.0
+DEAL-5043,PRT-1000,Nexus Analytics,Digital Transformation - Nexus Anal,Closed-Lost,Business Applications,1824177,Yes,2024-02-10,2024-05-20,Ethan Ng,EMEA,0,70,0.0,0.0
+DEAL-5044,PRT-1023,Insight Bridge,Data Platform - Insight Br,Proposal,Security,469285,Yes,2023-10-21,2024-01-17,Ethan Ng,EMEA,0,70,0.35,164250.0
+DEAL-5045,PRT-1008,BluePath Partners,Digital Transformation - BluePath P,Negotiation,Security,1663836,No,2023-05-21,2023-07-14,Alice Kim,EMEA,0,70,0.65,1081493.0
+DEAL-5046,PRT-1018,Stellar Systems,AI Modernization - Stellar Sy,Proposal,Security,1577580,No,2023-05-15,2023-07-07,Bob Patel,APAC,0,70,0.35,552153.0
+DEAL-5047,PRT-1006,Quantum Leap IT,Data Platform - Quantum Le,Prospect,Business Applications,1925721,No,2024-07-06,2024-11-06,Bob Patel,LATAM,0,70,0.05,96286.0
+DEAL-5048,PRT-1008,BluePath Partners,AI Modernization - BluePath P,Closed-Lost,Data & AI,992162,Yes,2024-05-08,2024-08-21,Bob Patel,EMEA,0,70,0.0,0.0
+DEAL-5049,PRT-1024,Fusion Data,AI Modernization - Fusion Dat,Closed-Lost,Data & AI,1668180,No,2024-02-11,2024-08-01,Alice Kim,ANZ,0,70,0.0,0.0
+DEAL-5050,PRT-1008,BluePath Partners,AI Modernization - BluePath P,Proposal,Business Applications,809068,No,2024-04-10,2024-08-12,Alice Kim,EMEA,0,70,0.35,283174.0
+DEAL-5051,PRT-1021,Zenith Solutions,AI Modernization - Zenith Sol,Qualification,Business Applications,474240,Yes,2023-01-26,2023-07-18,Diana Müller,EMEA,0,70,0.15,71136.0
+DEAL-5052,PRT-1029,Dynamic Edge,Cloud Migration - Dynamic Ed,Closed-Won,Data & AI,1994454,Yes,2024-02-23,2024-04-22,Carlos Rivera,LATAM,1994454,70,1.0,1994454.0
+DEAL-5053,PRT-1015,Catalyst Cloud,Cloud Migration - Catalyst C,Prospect,Azure Infrastructure,961359,No,2023-08-29,2024-02-12,Ethan Ng,LATAM,0,70,0.05,48068.0
+DEAL-5054,PRT-1013,Synapse Consulting,Digital Transformation - Synapse Co,Negotiation,Azure Infrastructure,1301116,No,2023-06-08,2023-10-22,Carlos Rivera,APAC,0,70,0.65,845725.0
+DEAL-5055,PRT-1001,CloudBridge Consulting,Security Overhaul - CloudBridg,Negotiation,Modern Work,1804009,No,2023-08-11,2024-01-01,Alice Kim,EMEA,0,70,0.65,1172606.0
+DEAL-5056,PRT-1021,Zenith Solutions,Security Overhaul - Zenith Sol,Proposal,Security,408057,Yes,2024-01-03,2024-02-17,Diana Müller,EMEA,0,70,0.35,142820.0
+DEAL-5057,PRT-1002,DataPeak Solutions,Digital Transformation - DataPeak S,Negotiation,Security,520800,Yes,2024-09-03,2024-10-08,Ethan Ng,LATAM,0,70,0.65,338520.0
+DEAL-5058,PRT-1006,Quantum Leap IT,Data Platform - Quantum Le,Prospect,Modern Work,1715095,Yes,2024-07-21,2024-10-12,Carlos Rivera,LATAM,0,70,0.05,85755.0
+DEAL-5059,PRT-1024,Fusion Data,AI Modernization - Fusion Dat,Prospect,Modern Work,282613,No,2024-09-02,2024-10-02,Bob Patel,ANZ,0,70,0.05,14131.0
+DEAL-5060,PRT-1003,Vertex Systems,Digital Transformation - Vertex Sys,Negotiation,Security,1666717,Yes,2023-01-27,2023-03-31,Ethan Ng,ANZ,0,70,0.65,1083366.0
+DEAL-5061,PRT-1010,TrueNorth Technologies,Cloud Migration - TrueNorth ,Prospect,Azure Infrastructure,1113281,Yes,2023-09-29,2023-11-11,Alice Kim,LATAM,0,70,0.05,55664.0
+DEAL-5062,PRT-1015,Catalyst Cloud,Data Platform - Catalyst C,Proposal,Data & AI,957924,Yes,2024-01-06,2024-06-15,Ethan Ng,LATAM,0,70,0.35,335273.0
+DEAL-5063,PRT-1001,CloudBridge Consulting,Security Overhaul - CloudBridg,Closed-Won,Data & AI,137560,No,2024-06-17,2024-10-02,Diana Müller,EMEA,137560,70,1.0,137560.0
+DEAL-5064,PRT-1013,Synapse Consulting,Digital Transformation - Synapse Co,Negotiation,Data & AI,685517,Yes,2024-05-17,2024-10-07,Alice Kim,APAC,0,70,0.65,445586.0
+DEAL-5065,PRT-1004,Pinnacle Tech,AI Modernization - Pinnacle T,Qualification,Azure Infrastructure,1262821,No,2024-08-22,2025-02-08,Diana Müller,North America,0,70,0.15,189423.0
+DEAL-5066,PRT-1016,Apex Innovations,Data Platform - Apex Innov,Negotiation,Modern Work,911922,No,2023-04-12,2023-06-10,Bob Patel,North America,0,70,0.65,592749.0
+DEAL-5067,PRT-1013,Synapse Consulting,Security Overhaul - Synapse Co,Qualification,Data & AI,665461,No,2024-04-09,2024-08-19,Carlos Rivera,APAC,0,70,0.15,99819.0
+DEAL-5068,PRT-1021,Zenith Solutions,Digital Transformation - Zenith Sol,Qualification,Data & AI,1754352,Yes,2023-06-06,2023-11-04,Alice Kim,EMEA,0,70,0.15,263153.0
+DEAL-5069,PRT-1013,Synapse Consulting,Data Platform - Synapse Co,Prospect,Data & AI,1239906,No,2024-01-17,2024-03-20,Alice Kim,APAC,0,70,0.05,61995.0
+DEAL-5070,PRT-1013,Synapse Consulting,AI Modernization - Synapse Co,Proposal,Business Applications,665252,No,2024-03-09,2024-04-21,Alice Kim,APAC,0,70,0.35,232838.0
+DEAL-5071,PRT-1018,Stellar Systems,Cloud Migration - Stellar Sy,Proposal,Data & AI,744242,No,2023-06-08,2023-11-08,Alice Kim,APAC,0,70,0.35,260485.0
+DEAL-5072,PRT-1024,Fusion Data,Data Platform - Fusion Dat,Qualification,Business Applications,1296756,Yes,2023-08-20,2024-01-06,Ethan Ng,ANZ,0,70,0.15,194513.0
+DEAL-5073,PRT-1029,Dynamic Edge,Cloud Migration - Dynamic Ed,Negotiation,Security,1483666,No,2023-10-01,2023-11-07,Carlos Rivera,LATAM,0,70,0.65,964383.0
+DEAL-5074,PRT-1011,Meridian Data,Security Overhaul - Meridian D,Prospect,Data & AI,307532,Yes,2023-05-27,2023-11-17,Alice Kim,North America,0,70,0.05,15377.0
+DEAL-5075,PRT-1023,Insight Bridge,Security Overhaul - Insight Br,Proposal,Security,340111,No,2024-01-21,2024-06-06,Carlos Rivera,EMEA,0,70,0.35,119039.0
+DEAL-5076,PRT-1023,Insight Bridge,Digital Transformation - Insight Br,Qualification,Modern Work,340112,Yes,2024-08-04,2024-09-24,Alice Kim,EMEA,0,70,0.15,51017.0
+DEAL-5077,PRT-1008,BluePath Partners,Data Platform - BluePath P,Proposal,Azure Infrastructure,878606,No,2024-03-10,2024-08-11,Bob Patel,EMEA,0,70,0.35,307512.0
+DEAL-5078,PRT-1024,Fusion Data,Digital Transformation - Fusion Dat,Proposal,Security,1432326,No,2023-12-20,2024-05-08,Ethan Ng,ANZ,0,70,0.35,501314.0
+DEAL-5079,PRT-1021,Zenith Solutions,Data Platform - Zenith Sol,Qualification,Data & AI,26120,Yes,2023-08-14,2023-12-23,Carlos Rivera,EMEA,0,70,0.15,3918.0
+DEAL-5080,PRT-1006,Quantum Leap IT,AI Modernization - Quantum Le,Closed-Won,Data & AI,26210,No,2023-09-19,2024-01-01,Diana Müller,LATAM,26210,70,1.0,26210.0
+DEAL-5081,PRT-1005,Axiom Cloud,Data Platform - Axiom Clou,Prospect,Business Applications,1757670,No,2024-06-29,2024-09-25,Alice Kim,EMEA,0,70,0.05,87884.0
+DEAL-5082,PRT-1012,CoreEdge Solutions,Digital Transformation - CoreEdge S,Closed-Won,Azure Infrastructure,1941817,Yes,2023-02-13,2023-07-04,Carlos Rivera,ANZ,1941817,70,1.0,1941817.0
+DEAL-5083,PRT-1018,Stellar Systems,AI Modernization - Stellar Sy,Proposal,Data & AI,859414,Yes,2024-02-19,2024-07-04,Carlos Rivera,APAC,0,70,0.35,300795.0
+DEAL-5084,PRT-1005,Axiom Cloud,AI Modernization - Axiom Clou,Closed-Won,Data & AI,925850,Yes,2024-09-24,2025-02-18,Bob Patel,EMEA,925850,70,1.0,925850.0
+DEAL-5085,PRT-1013,Synapse Consulting,Security Overhaul - Synapse Co,Negotiation,Security,1574066,No,2024-06-20,2024-08-09,Bob Patel,APAC,0,70,0.65,1023143.0
+DEAL-5086,PRT-1010,TrueNorth Technologies,Digital Transformation - TrueNorth ,Closed-Won,Business Applications,1079446,Yes,2023-03-20,2023-08-27,Carlos Rivera,LATAM,1079446,70,1.0,1079446.0
+DEAL-5087,PRT-1011,Meridian Data,Digital Transformation - Meridian D,Closed-Won,Modern Work,546804,Yes,2023-06-01,2023-08-30,Bob Patel,North America,546804,70,1.0,546804.0
+DEAL-5088,PRT-1019,Vanguard IT,Security Overhaul - Vanguard I,Qualification,Azure Infrastructure,1592187,No,2023-03-19,2023-06-02,Ethan Ng,EMEA,0,70,0.15,238828.0
+DEAL-5089,PRT-1020,Orbit Partners,AI Modernization - Orbit Part,Negotiation,Modern Work,932249,Yes,2024-10-01,2025-01-21,Diana Müller,ANZ,0,70,0.65,605962.0
+DEAL-5090,PRT-1014,Horizon AI,AI Modernization - Horizon AI,Negotiation,Business Applications,165589,No,2023-10-09,2023-11-22,Diana Müller,LATAM,0,70,0.65,107633.0
+DEAL-5091,PRT-1014,Horizon AI,Digital Transformation - Horizon AI,Prospect,Data & AI,1299766,No,2024-01-13,2024-04-25,Diana Müller,LATAM,0,70,0.05,64988.0
+DEAL-5092,PRT-1018,Stellar Systems,Data Platform - Stellar Sy,Negotiation,Modern Work,684290,No,2023-02-12,2023-07-07,Ethan Ng,APAC,0,70,0.65,444788.0
+DEAL-5093,PRT-1004,Pinnacle Tech,AI Modernization - Pinnacle T,Closed-Lost,Data & AI,1068115,Yes,2024-04-06,2024-06-01,Alice Kim,North America,0,70,0.0,0.0
+DEAL-5094,PRT-1007,SkyNet Integrations,Data Platform - SkyNet Int,Closed-Won,Business Applications,342914,No,2024-03-25,2024-09-05,Carlos Rivera,North America,342914,70,1.0,342914.0
+DEAL-5095,PRT-1029,Dynamic Edge,Data Platform - Dynamic Ed,Qualification,Data & AI,1665128,No,2024-02-23,2024-06-18,Alice Kim,LATAM,0,70,0.15,249769.0
+DEAL-5096,PRT-1010,TrueNorth Technologies,AI Modernization - TrueNorth ,Prospect,Business Applications,1841400,Yes,2024-01-31,2024-05-12,Carlos Rivera,LATAM,0,70,0.05,92070.0
+DEAL-5097,PRT-1002,DataPeak Solutions,AI Modernization - DataPeak S,Negotiation,Azure Infrastructure,280431,Yes,2023-05-25,2023-09-21,Carlos Rivera,LATAM,0,70,0.65,182280.0
+DEAL-5098,PRT-1017,Luminary Tech,Data Platform - Luminary T,Proposal,Data & AI,1364812,No,2023-12-03,2024-02-03,Ethan Ng,LATAM,0,70,0.35,477684.0
+DEAL-5099,PRT-1011,Meridian Data,Cloud Migration - Meridian D,Prospect,Security,1997404,No,2023-11-13,2024-01-28,Bob Patel,North America,0,70,0.05,99870.0
+DEAL-5100,PRT-1007,SkyNet Integrations,AI Modernization - SkyNet Int,Closed-Lost,Data & AI,1074702,Yes,2023-06-08,2023-07-27,Carlos Rivera,North America,0,70,0.0,0.0
+DEAL-5101,PRT-1028,Pulse Technologies,Cloud Migration - Pulse Tech,Closed-Won,Modern Work,389261,Yes,2023-05-15,2023-09-18,Diana Müller,APAC,389261,70,1.0,389261.0
+DEAL-5102,PRT-1001,CloudBridge Consulting,Data Platform - CloudBridg,Proposal,Security,1587878,No,2023-09-01,2024-01-22,Bob Patel,EMEA,0,70,0.35,555757.0
+DEAL-5103,PRT-1017,Luminary Tech,AI Modernization - Luminary T,Qualification,Business Applications,933999,No,2024-04-25,2024-07-13,Carlos Rivera,LATAM,0,70,0.15,140100.0
+DEAL-5104,PRT-1024,Fusion Data,Cloud Migration - Fusion Dat,Proposal,Modern Work,1690362,Yes,2024-06-24,2024-11-08,Carlos Rivera,ANZ,0,70,0.35,591627.0
+DEAL-5105,PRT-1001,CloudBridge Consulting,Digital Transformation - CloudBridg,Negotiation,Business Applications,1795024,Yes,2024-01-16,2024-07-05,Carlos Rivera,EMEA,0,70,0.65,1166766.0
+DEAL-5106,PRT-1002,DataPeak Solutions,Data Platform - DataPeak S,Closed-Won,Modern Work,1752831,No,2023-10-07,2024-02-29,Alice Kim,LATAM,1752831,70,1.0,1752831.0
+DEAL-5107,PRT-1029,Dynamic Edge,Digital Transformation - Dynamic Ed,Qualification,Azure Infrastructure,121687,No,2024-04-06,2024-08-03,Ethan Ng,LATAM,0,70,0.15,18253.0
+DEAL-5108,PRT-1011,Meridian Data,Cloud Migration - Meridian D,Qualification,Data & AI,678330,Yes,2023-03-25,2023-07-28,Carlos Rivera,North America,0,70,0.15,101750.0
+DEAL-5109,PRT-1025,Matrix Cloud,Security Overhaul - Matrix Clo,Prospect,Modern Work,1601405,No,2023-02-09,2023-05-23,Diana Müller,LATAM,0,70,0.05,80070.0
+DEAL-5110,PRT-1019,Vanguard IT,AI Modernization - Vanguard I,Prospect,Modern Work,1761044,Yes,2023-03-23,2023-04-26,Ethan Ng,EMEA,0,70,0.05,88052.0
+DEAL-5111,PRT-1023,Insight Bridge,AI Modernization - Insight Br,Negotiation,Modern Work,641559,Yes,2024-03-09,2024-05-06,Alice Kim,EMEA,0,70,0.65,417013.0
+DEAL-5112,PRT-1007,SkyNet Integrations,Digital Transformation - SkyNet Int,Proposal,Data & AI,1764661,No,2024-09-29,2025-02-23,Ethan Ng,North America,0,70,0.35,617631.0
+DEAL-5113,PRT-1017,Luminary Tech,Cloud Migration - Luminary T,Prospect,Modern Work,620841,No,2024-06-11,2024-12-05,Alice Kim,LATAM,0,70,0.05,31042.0
+DEAL-5114,PRT-1019,Vanguard IT,Cloud Migration - Vanguard I,Proposal,Data & AI,1107826,No,2024-08-07,2024-12-21,Alice Kim,EMEA,0,70,0.35,387739.0
+DEAL-5115,PRT-1016,Apex Innovations,Digital Transformation - Apex Innov,Proposal,Azure Infrastructure,1841508,No,2024-06-03,2024-11-21,Alice Kim,North America,0,70,0.35,644528.0
+DEAL-5116,PRT-1020,Orbit Partners,Digital Transformation - Orbit Part,Proposal,Security,1663646,Yes,2024-01-18,2024-04-21,Carlos Rivera,ANZ,0,70,0.35,582276.0
+DEAL-5117,PRT-1007,SkyNet Integrations,AI Modernization - SkyNet Int,Closed-Won,Modern Work,102978,No,2023-04-17,2023-10-12,Ethan Ng,North America,102978,70,1.0,102978.0
+DEAL-5118,PRT-1010,TrueNorth Technologies,Security Overhaul - TrueNorth ,Closed-Won,Modern Work,1711833,Yes,2023-06-29,2023-11-24,Alice Kim,LATAM,1711833,70,1.0,1711833.0
+DEAL-5119,PRT-1022,Prism Analytics,AI Modernization - Prism Anal,Closed-Won,Modern Work,101868,Yes,2024-04-13,2024-05-22,Alice Kim,EMEA,101868,70,1.0,101868.0

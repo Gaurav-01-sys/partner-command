@@ -1,0 +1,11 @@
+dash>=2.17.0
+dash-bootstrap-components>=1.6.0
+dash-ag-grid>=31.0.0
+pandas
+plotly>=5.0.0
+numpy
+python-dotenv
+openai>=1.0.0
+markitdown
+gunicorn>=21.0.0
+scikit-learn

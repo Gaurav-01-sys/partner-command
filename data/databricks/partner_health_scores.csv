@@ -1,0 +1,31 @@
+partner_id,partner_name,tier,region,health_score,churn_risk,deal_propensity_score,cert_count,active_deals,dbu_months_active,last_scored,recommendation
+PRT-1000,Nexus Analytics,Bronze,EMEA,86.8,Low,0.72,4,1,72,2024-11-07,Schedule QBR
+PRT-1001,CloudBridge Consulting,Gold,EMEA,70.3,Low,0.68,3,5,24,2024-11-20,Offer training vouchers
+PRT-1002,DataPeak Solutions,Bronze,LATAM,73.0,Low,0.76,1,6,48,2024-12-18,Enroll in FastTrack
+PRT-1003,Vertex Systems,Silver,ANZ,62.3,Low,0.68,2,4,48,2024-11-27,Schedule QBR
+PRT-1004,Pinnacle Tech,Silver,North America,68.6,Low,0.92,2,3,72,2024-12-24,Schedule QBR
+PRT-1005,Axiom Cloud,Silver,EMEA,83.7,Low,0.67,4,3,48,2024-11-15,Upsell to Gold tier
+PRT-1006,Quantum Leap IT,Gold,LATAM,55.4,Medium,0.67,1,4,48,2024-10-09,Offer training vouchers
+PRT-1007,SkyNet Integrations,Bronze,North America,92.4,Low,0.42,3,5,72,2024-10-27,Review co-sell pipeline
+PRT-1008,BluePath Partners,Silver,EMEA,97.2,Low,0.6,3,4,72,2024-11-30,Assign dedicated PDM
+PRT-1009,Elevate Digital,Bronze,LATAM,100.0,Low,0.42,4,5,72,2024-12-23,Offer training vouchers
+PRT-1010,TrueNorth Technologies,Silver,LATAM,100.0,Low,0.93,4,6,96,2024-12-21,Offer training vouchers
+PRT-1011,Meridian Data,Gold,North America,67.7,Low,0.54,1,4,48,2024-12-09,Review co-sell pipeline
+PRT-1012,CoreEdge Solutions,Silver,ANZ,56.5,Medium,0.76,2,3,48,2024-11-16,Review co-sell pipeline
+PRT-1013,Synapse Consulting,Silver,APAC,100.0,Low,0.86,4,7,96,2024-12-06,Offer training vouchers
+PRT-1014,Horizon AI,Bronze,LATAM,70.5,Low,0.9,1,4,72,2024-12-06,Assign dedicated PDM
+PRT-1015,Catalyst Cloud,Bronze,LATAM,66.1,Low,0.88,2,4,48,2024-12-02,Assign dedicated PDM
+PRT-1016,Apex Innovations,Gold,North America,68.7,Low,0.4,4,2,24,2024-10-18,Assign dedicated PDM
+PRT-1017,Luminary Tech,Gold,LATAM,74.3,Low,0.44,2,4,72,2024-12-22,Offer training vouchers
+PRT-1018,Stellar Systems,Gold,APAC,85.2,Low,0.5,4,5,48,2024-11-16,Review co-sell pipeline
+PRT-1019,Vanguard IT,Bronze,EMEA,89.3,Low,0.47,4,4,48,2024-10-30,Assign dedicated PDM
+PRT-1020,Orbit Partners,Bronze,ANZ,61.2,Low,0.8,4,3,0,2024-12-01,Enroll in FastTrack
+PRT-1021,Zenith Solutions,Gold,EMEA,60.6,Low,0.52,1,8,0,2024-10-21,Enroll in FastTrack
+PRT-1022,Prism Analytics,Silver,EMEA,55.7,Medium,0.41,4,2,0,2024-10-06,Schedule QBR
+PRT-1023,Insight Bridge,Bronze,EMEA,44.5,Medium,0.49,1,5,0,2024-12-20,Review co-sell pipeline
+PRT-1024,Fusion Data,Silver,ANZ,41.8,Medium,0.71,2,5,0,2024-10-08,Schedule QBR
+PRT-1025,Matrix Cloud,Bronze,LATAM,30.2,Medium,0.5,3,1,0,2024-11-21,Review co-sell pipeline
+PRT-1026,Clarity Systems,Bronze,ANZ,70.4,Low,0.75,4,4,0,2024-12-24,Offer training vouchers
+PRT-1027,Nexgen Consulting,Silver,ANZ,55.9,Medium,0.52,3,3,0,2024-12-17,Assign dedicated PDM
+PRT-1028,Pulse Technologies,Gold,APAC,50.3,Medium,0.49,4,1,0,2024-11-22,Review co-sell pipeline
+PRT-1029,Dynamic Edge,Silver,LATAM,51.9,Medium,0.72,3,5,0,2024-10-24,Review co-sell pipeline

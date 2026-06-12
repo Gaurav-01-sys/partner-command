@@ -1,0 +1,31 @@
+partner_id,partner_name,mpn_id,tier,region,solution_area,contact_email,contact_phone,enrolled_date,status,country,employee_count,annual_revenue_usd
+PRT-1000,Nexus Analytics,MPN5614226,Bronze,EMEA,Modern Work,contact@nexusanalytics.com,+1-342-854-2679,2022-01-26,Active,UK,250,28814694
+PRT-1001,CloudBridge Consulting,MPN4668136,Gold,EMEA,Business Applications,contact@cloudbridgeconsulting.com,+1-816-127-4257,2022-04-06,Active,Singapore,25,30645908
+PRT-1002,DataPeak Solutions,MPN3678638,Bronze,LATAM,Security,contact@datapeaksolutions.com,+1-484-259-4527,2022-01-07,Inactive,Canada,10,6724068
+PRT-1003,Vertex Systems,MPN6770619,Silver,ANZ,Security,contact@vertexsystems.com,+1-244-847-8527,2023-01-03,Active,Singapore,10,37546819
+PRT-1004,Pinnacle Tech,MPN4226067,Silver,North America,Data & AI,contact@pinnacletech.com,+1-877-333-5741,2023-01-06,Inactive,India,1000,7278091
+PRT-1005,Axiom Cloud,MPN7120868,Silver,EMEA,Security,contact@axiomcloud.com,+1-563-314-5374,2023-04-10,Active,UK,250,43112671
+PRT-1006,Quantum Leap IT,MPN3741438,Gold,LATAM,Azure Infrastructure,contact@quantumleapit.com,+1-476-755-4598,2022-09-08,Active,USA,25,2654210
+PRT-1007,SkyNet Integrations,MPN5491946,Bronze,North America,Modern Work,contact@skynetintegrations.com,+1-780-997-6155,2023-02-15,Active,Brazil,100,43641058
+PRT-1008,BluePath Partners,MPN3342608,Silver,EMEA,Business Applications,contact@bluepathpartners.com,+1-751-369-8019,2022-09-29,Inactive,Singapore,50,15218366
+PRT-1009,Elevate Digital,MPN9548432,Bronze,LATAM,Data & AI,contact@elevatedigital.com,+1-973-148-2796,2022-05-22,Active,Germany,1000,46166321
+PRT-1010,TrueNorth Technologies,MPN7455324,Silver,LATAM,Business Applications,contact@truenorthtechnologies.com,+1-679-641-5119,2022-03-07,Inactive,USA,500,48866822
+PRT-1011,Meridian Data,MPN6707197,Gold,North America,Security,contact@meridiandata.com,+1-645-261-8433,2022-10-01,Active,Australia,250,12489124
+PRT-1012,CoreEdge Solutions,MPN6007072,Silver,ANZ,Business Applications,contact@coreedgesolutions.com,+1-403-256-7126,2022-04-19,Active,USA,250,22253744
+PRT-1013,Synapse Consulting,MPN7089806,Silver,APAC,Modern Work,contact@synapseconsulting.com,+1-259-346-2290,2022-04-25,Active,Brazil,1000,5144773
+PRT-1014,Horizon AI,MPN3154051,Bronze,LATAM,Business Applications,contact@horizonai.com,+1-369-371-9645,2022-05-09,Inactive,Singapore,25,36691547
+PRT-1015,Catalyst Cloud,MPN6229731,Bronze,LATAM,Security,contact@catalystcloud.com,+1-648-629-8397,2022-07-25,Active,India,10,23188538
+PRT-1016,Apex Innovations,MPN4694634,Gold,North America,Data & AI,contact@apexinnovations.com,+1-924-746-1964,2022-08-24,Active,USA,1000,22674680
+PRT-1017,Luminary Tech,MPN5672073,Gold,LATAM,Modern Work,contact@luminarytech.com,+1-752-235-8744,2022-09-01,Active,Brazil,1000,27817331
+PRT-1018,Stellar Systems,MPN8231838,Gold,APAC,Azure Infrastructure,contact@stellarsystems.com,+1-620-578-1887,2022-04-10,Active,UK,10,27519456
+PRT-1019,Vanguard IT,MPN5171761,Bronze,EMEA,Modern Work,contact@vanguardit.com,+1-749-559-3296,2022-04-22,Active,Australia,100,17264226
+PRT-1020,Orbit Partners,MPN8434500,Bronze,ANZ,Data & AI,contact@orbitpartners.com,+1-251-767-9856,2022-03-19,Active,UK,1000,16363159
+PRT-1021,Zenith Solutions,MPN9075854,Gold,EMEA,Azure Infrastructure,contact@zenithsolutions.com,+1-260-268-7209,2023-05-13,Active,Singapore,50,31035094
+PRT-1022,Prism Analytics,MPN3597059,Silver,EMEA,Security,contact@prismanalytics.com,+1-422-159-9883,2023-05-14,Active,Canada,10,3864995
+PRT-1023,Insight Bridge,MPN9910817,Bronze,EMEA,Data & AI,contact@insightbridge.com,+1-720-182-4044,2023-05-30,Active,UK,500,16284266
+PRT-1024,Fusion Data,MPN1666754,Silver,ANZ,Data & AI,contact@fusiondata.com,+1-629-773-9565,2022-09-10,Active,Australia,25,45444549
+PRT-1025,Matrix Cloud,MPN5456272,Bronze,LATAM,Modern Work,contact@matrixcloud.com,+1-887-760-5915,2022-09-02,Active,UK,10,31255020
+PRT-1026,Clarity Systems,MPN2229110,Bronze,ANZ,Modern Work,contact@claritysystems.com,+1-718-371-3170,2022-04-13,Inactive,UK,25,25298543
+PRT-1027,Nexgen Consulting,MPN6075395,Silver,ANZ,Business Applications,contact@nexgenconsulting.com,+1-208-783-5905,2023-03-25,Inactive,UK,25,18248007
+PRT-1028,Pulse Technologies,MPN3607983,Gold,APAC,Security,contact@pulsetechnologies.com,+1-819-315-6617,2022-04-20,Active,Australia,250,33284817
+PRT-1029,Dynamic Edge,MPN2548511,Silver,LATAM,Security,contact@dynamicedge.com,+1-245-103-6464,2022-02-22,Active,Australia,25,30151079
