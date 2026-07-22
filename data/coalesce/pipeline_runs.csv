@@ -1,0 +1,13 @@
+node_name,node_type,database,schema,run_status,last_run_at,row_count,execution_time_sec,column_count,lineage_parents,lineage_children,owner,description
+src_partners,Source,PARTNER_DW,SOURCE,Success,2024-11-20,92670,205,9,0,1,analytics_eng,Coalesce node for src partners pipeline
+src_deals,Source,PARTNER_DW,SOURCE,Success,2024-12-21,21406,53,11,3,2,bi_team,Coalesce node for src deals pipeline
+src_certifications,Source,PARTNER_DW,SOURCE,Success,2024-12-10,92840,28,10,3,0,data_team,Coalesce node for src certifications pipeline
+src_usage,Source,PARTNER_DW,SOURCE,Success,2024-12-23,78875,224,7,0,2,data_team,Coalesce node for src usage pipeline
+stg_partners,Staging,PARTNER_DW,STAGING,Success,2024-11-24,5148,198,17,2,4,data_team,Coalesce node for stg partners pipeline
+stg_deals,Staging,PARTNER_DW,STAGING,Success,2024-12-31,23173,255,19,0,1,bi_team,Coalesce node for stg deals pipeline
+stg_certifications,Staging,PARTNER_DW,STAGING,Success,2024-12-30,37687,101,6,1,4,data_team,Coalesce node for stg certifications pipeline
+stg_usage,Staging,PARTNER_DW,STAGING,Success,2024-12-14,31559,2,10,0,2,analytics_eng,Coalesce node for stg usage pipeline
+int_partner_metrics,Transform,PARTNER_DW,TRANSFORM,Success,2024-11-23,53343,104,21,0,0,data_team,Coalesce node for int partner metrics pipeline
+int_deal_pipeline,Transform,PARTNER_DW,TRANSFORM,Success,2024-12-06,73484,300,16,2,2,data_team,Coalesce node for int deal pipeline pipeline
+fct_revenue,Publish,PARTNER_DW,PUBLISH,Running,2024-12-09,59806,208,23,0,2,data_team,Coalesce node for fct revenue pipeline
+mart_partner_360,Publish,PARTNER_DW,PUBLISH,Success,2024-11-27,73420,39,21,2,2,data_team,Coalesce node for mart partner 360 pipeline

@@ -1,0 +1,1177 @@
+partner_id,partner_name,product,sku,month,dbu_consumed,cost_usd,overage_flag,cluster_hours
+PRT-1000,Nexus Analytics,Databricks SQL,Premium,2023-01,1303.9,586.76,No,326.0
+PRT-1000,Nexus Analytics,Databricks SQL,Enterprise,2023-02,1466.25,659.81,No,366.6
+PRT-1000,Nexus Analytics,Databricks SQL,Standard,2023-03,4335.7,1951.07,Yes,1083.9
+PRT-1000,Nexus Analytics,Databricks SQL,Standard,2023-04,1402.42,631.09,No,350.6
+PRT-1000,Nexus Analytics,Databricks SQL,Developer,2023-05,2212.91,995.81,No,553.2
+PRT-1000,Nexus Analytics,Databricks SQL,Developer,2023-06,3729.37,1678.22,Yes,932.3
+PRT-1000,Nexus Analytics,Databricks SQL,Premium,2023-07,1728.23,777.7,No,432.1
+PRT-1000,Nexus Analytics,Databricks SQL,Developer,2023-08,2506.21,1127.79,No,626.6
+PRT-1000,Nexus Analytics,Databricks SQL,Standard,2023-09,1868.37,840.77,No,467.1
+PRT-1000,Nexus Analytics,Databricks SQL,Developer,2023-10,4015.68,1807.06,Yes,1003.9
+PRT-1000,Nexus Analytics,Databricks SQL,Premium,2023-11,440.69,198.31,No,110.2
+PRT-1000,Nexus Analytics,Databricks SQL,Standard,2023-12,2750.1,1237.55,No,687.5
+PRT-1000,Nexus Analytics,Databricks SQL,Standard,2024-01,557.86,251.04,No,139.5
+PRT-1000,Nexus Analytics,Databricks SQL,Standard,2024-02,3321.55,1494.7,Yes,830.4
+PRT-1000,Nexus Analytics,Databricks SQL,Developer,2024-03,2257.28,1015.78,No,564.3
+PRT-1000,Nexus Analytics,Databricks SQL,Developer,2024-04,874.89,393.7,No,218.7
+PRT-1000,Nexus Analytics,Databricks SQL,Enterprise,2024-05,1790.16,805.57,No,447.5
+PRT-1000,Nexus Analytics,Databricks SQL,Standard,2024-06,3647.73,1641.48,Yes,911.9
+PRT-1000,Nexus Analytics,Databricks SQL,Developer,2024-07,3093.51,1392.08,Yes,773.4
+PRT-1000,Nexus Analytics,Databricks SQL,Enterprise,2024-08,1409.05,634.07,No,352.3
+PRT-1000,Nexus Analytics,Databricks SQL,Developer,2024-09,421.45,189.65,No,105.4
+PRT-1000,Nexus Analytics,Databricks SQL,Premium,2024-10,1848.39,831.78,No,462.1
+PRT-1000,Nexus Analytics,Databricks SQL,Premium,2024-11,4766.31,2144.84,Yes,1191.6
+PRT-1000,Nexus Analytics,Databricks SQL,Developer,2024-12,4250.91,1912.91,Yes,1062.7
+PRT-1000,Nexus Analytics,Unity Catalog,Enterprise,2023-01,222.25,66.67,No,55.6
+PRT-1000,Nexus Analytics,Unity Catalog,Standard,2023-02,1218.18,365.45,No,304.5
+PRT-1000,Nexus Analytics,Unity Catalog,Enterprise,2023-03,1842.65,552.79,No,460.7
+PRT-1000,Nexus Analytics,Unity Catalog,Developer,2023-04,3045.22,913.57,Yes,761.3
+PRT-1000,Nexus Analytics,Unity Catalog,Standard,2023-05,4746.68,1424.0,Yes,1186.7
+PRT-1000,Nexus Analytics,Unity Catalog,Enterprise,2023-06,2247.5,674.25,No,561.9
+PRT-1000,Nexus Analytics,Unity Catalog,Standard,2023-07,2890.91,867.27,No,722.7
+PRT-1000,Nexus Analytics,Unity Catalog,Standard,2023-08,2020.27,606.08,No,505.1
+PRT-1000,Nexus Analytics,Unity Catalog,Enterprise,2023-09,1285.58,385.67,No,321.4
+PRT-1000,Nexus Analytics,Unity Catalog,Premium,2023-10,178.27,53.48,No,44.6
+PRT-1000,Nexus Analytics,Unity Catalog,Developer,2023-11,2520.27,756.08,No,630.1
+PRT-1000,Nexus Analytics,Unity Catalog,Enterprise,2023-12,4572.04,1371.61,Yes,1143.0
+PRT-1000,Nexus Analytics,Unity Catalog,Standard,2024-01,1345.79,403.74,No,336.4
+PRT-1000,Nexus Analytics,Unity Catalog,Premium,2024-02,3534.99,1060.5,Yes,883.7
+PRT-1000,Nexus Analytics,Unity Catalog,Standard,2024-03,4982.01,1494.6,Yes,1245.5
+PRT-1000,Nexus Analytics,Unity Catalog,Developer,2024-04,3485.2,1045.56,Yes,871.3
+PRT-1000,Nexus Analytics,Unity Catalog,Premium,2024-05,1040.88,312.26,No,260.2
+PRT-1000,Nexus Analytics,Unity Catalog,Developer,2024-06,4271.49,1281.45,Yes,1067.9
+PRT-1000,Nexus Analytics,Unity Catalog,Developer,2024-07,904.65,271.39,No,226.2
+PRT-1000,Nexus Analytics,Unity Catalog,Standard,2024-08,4986.45,1495.93,Yes,1246.6
+PRT-1000,Nexus Analytics,Unity Catalog,Enterprise,2024-09,3355.81,1006.74,Yes,839.0
+PRT-1000,Nexus Analytics,Unity Catalog,Standard,2024-10,2772.49,831.75,No,693.1
+PRT-1000,Nexus Analytics,Unity Catalog,Premium,2024-11,4462.09,1338.63,Yes,1115.5
+PRT-1000,Nexus Analytics,Unity Catalog,Premium,2024-12,3573.46,1072.04,Yes,893.4
+PRT-1000,Nexus Analytics,Workflows,Premium,2023-01,3978.8,596.82,Yes,994.7
+PRT-1000,Nexus Analytics,Workflows,Premium,2023-02,650.74,97.61,No,162.7
+PRT-1000,Nexus Analytics,Workflows,Premium,2023-03,3970.73,595.61,Yes,992.7
+PRT-1000,Nexus Analytics,Workflows,Enterprise,2023-04,3962.35,594.35,Yes,990.6
+PRT-1000,Nexus Analytics,Workflows,Standard,2023-05,1836.44,275.47,No,459.1
+PRT-1000,Nexus Analytics,Workflows,Premium,2023-06,2363.66,354.55,No,590.9
+PRT-1000,Nexus Analytics,Workflows,Enterprise,2023-07,3079.14,461.87,Yes,769.8
+PRT-1000,Nexus Analytics,Workflows,Developer,2023-08,375.45,56.32,No,93.9
+PRT-1000,Nexus Analytics,Workflows,Developer,2023-09,4998.0,749.7,Yes,1249.5
+PRT-1000,Nexus Analytics,Workflows,Developer,2023-10,2652.19,397.83,No,663.0
+PRT-1000,Nexus Analytics,Workflows,Enterprise,2023-11,4125.53,618.83,Yes,1031.4
+PRT-1000,Nexus Analytics,Workflows,Standard,2023-12,670.37,100.56,No,167.6
+PRT-1000,Nexus Analytics,Workflows,Developer,2024-01,3229.58,484.44,Yes,807.4
+PRT-1000,Nexus Analytics,Workflows,Standard,2024-02,2355.87,353.38,No,589.0
+PRT-1000,Nexus Analytics,Workflows,Premium,2024-03,685.26,102.79,No,171.3
+PRT-1000,Nexus Analytics,Workflows,Premium,2024-04,3850.52,577.58,Yes,962.6
+PRT-1000,Nexus Analytics,Workflows,Enterprise,2024-05,2191.46,328.72,No,547.9
+PRT-1000,Nexus Analytics,Workflows,Premium,2024-06,4165.38,624.81,Yes,1041.3
+PRT-1000,Nexus Analytics,Workflows,Premium,2024-07,1555.42,233.31,No,388.9
+PRT-1000,Nexus Analytics,Workflows,Premium,2024-08,1647.17,247.08,No,411.8
+PRT-1000,Nexus Analytics,Workflows,Standard,2024-09,1762.81,264.42,No,440.7
+PRT-1000,Nexus Analytics,Workflows,Standard,2024-10,4237.37,635.61,Yes,1059.3
+PRT-1000,Nexus Analytics,Workflows,Standard,2024-11,1021.69,153.25,No,255.4
+PRT-1000,Nexus Analytics,Workflows,Standard,2024-12,669.59,100.44,No,167.4
+PRT-1001,CloudBridge Consulting,Databricks SQL,Premium,2023-01,3222.89,1450.3,Yes,805.7
+PRT-1001,CloudBridge Consulting,Databricks SQL,Standard,2023-02,897.44,403.85,No,224.4
+PRT-1001,CloudBridge Consulting,Databricks SQL,Enterprise,2023-03,4220.52,1899.23,Yes,1055.1
+PRT-1001,CloudBridge Consulting,Databricks SQL,Enterprise,2023-04,4134.92,1860.71,Yes,1033.7
+PRT-1001,CloudBridge Consulting,Databricks SQL,Standard,2023-05,452.05,203.42,No,113.0
+PRT-1001,CloudBridge Consulting,Databricks SQL,Developer,2023-06,3273.09,1472.89,Yes,818.3
+PRT-1001,CloudBridge Consulting,Databricks SQL,Enterprise,2023-07,3109.64,1399.34,Yes,777.4
+PRT-1001,CloudBridge Consulting,Databricks SQL,Standard,2023-08,2515.29,1131.88,No,628.8
+PRT-1001,CloudBridge Consulting,Databricks SQL,Standard,2023-09,3227.44,1452.35,Yes,806.9
+PRT-1001,CloudBridge Consulting,Databricks SQL,Developer,2023-10,2440.58,1098.26,No,610.1
+PRT-1001,CloudBridge Consulting,Databricks SQL,Enterprise,2023-11,1522.3,685.03,No,380.6
+PRT-1001,CloudBridge Consulting,Databricks SQL,Premium,2023-12,3458.64,1556.39,Yes,864.7
+PRT-1001,CloudBridge Consulting,Databricks SQL,Developer,2024-01,2226.05,1001.72,No,556.5
+PRT-1001,CloudBridge Consulting,Databricks SQL,Standard,2024-02,2348.99,1057.05,No,587.2
+PRT-1001,CloudBridge Consulting,Databricks SQL,Standard,2024-03,3052.97,1373.84,Yes,763.2
+PRT-1001,CloudBridge Consulting,Databricks SQL,Standard,2024-04,4314.35,1941.46,Yes,1078.6
+PRT-1001,CloudBridge Consulting,Databricks SQL,Standard,2024-05,3684.29,1657.93,Yes,921.1
+PRT-1001,CloudBridge Consulting,Databricks SQL,Premium,2024-06,4878.1,2195.15,Yes,1219.5
+PRT-1001,CloudBridge Consulting,Databricks SQL,Enterprise,2024-07,3815.29,1716.88,Yes,953.8
+PRT-1001,CloudBridge Consulting,Databricks SQL,Developer,2024-08,1629.62,733.33,No,407.4
+PRT-1001,CloudBridge Consulting,Databricks SQL,Developer,2024-09,656.48,295.42,No,164.1
+PRT-1001,CloudBridge Consulting,Databricks SQL,Enterprise,2024-10,1277.2,574.74,No,319.3
+PRT-1001,CloudBridge Consulting,Databricks SQL,Developer,2024-11,300.5,135.22,No,75.1
+PRT-1001,CloudBridge Consulting,Databricks SQL,Developer,2024-12,4327.61,1947.42,Yes,1081.9
+PRT-1002,DataPeak Solutions,Delta Lake,Standard,2023-01,4672.07,1027.86,Yes,1168.0
+PRT-1002,DataPeak Solutions,Delta Lake,Premium,2023-02,989.68,217.73,No,247.4
+PRT-1002,DataPeak Solutions,Delta Lake,Developer,2023-03,2516.41,553.61,No,629.1
+PRT-1002,DataPeak Solutions,Delta Lake,Standard,2023-04,2518.86,554.15,No,629.7
+PRT-1002,DataPeak Solutions,Delta Lake,Enterprise,2023-05,2511.98,552.64,No,628.0
+PRT-1002,DataPeak Solutions,Delta Lake,Developer,2023-06,4728.9,1040.36,Yes,1182.2
+PRT-1002,DataPeak Solutions,Delta Lake,Premium,2023-07,4835.1,1063.72,Yes,1208.8
+PRT-1002,DataPeak Solutions,Delta Lake,Enterprise,2023-08,2937.55,646.26,No,734.4
+PRT-1002,DataPeak Solutions,Delta Lake,Developer,2023-09,300.18,66.04,No,75.0
+PRT-1002,DataPeak Solutions,Delta Lake,Developer,2023-10,3007.72,661.7,Yes,751.9
+PRT-1002,DataPeak Solutions,Delta Lake,Enterprise,2023-11,1464.45,322.18,No,366.1
+PRT-1002,DataPeak Solutions,Delta Lake,Developer,2023-12,4243.5,933.57,Yes,1060.9
+PRT-1002,DataPeak Solutions,Delta Lake,Standard,2024-01,712.98,156.86,No,178.2
+PRT-1002,DataPeak Solutions,Delta Lake,Developer,2024-02,3651.16,803.26,Yes,912.8
+PRT-1002,DataPeak Solutions,Delta Lake,Developer,2024-03,1861.39,409.51,No,465.3
+PRT-1002,DataPeak Solutions,Delta Lake,Premium,2024-04,303.23,66.71,No,75.8
+PRT-1002,DataPeak Solutions,Delta Lake,Standard,2024-05,1844.49,405.79,No,461.1
+PRT-1002,DataPeak Solutions,Delta Lake,Developer,2024-06,413.98,91.08,No,103.5
+PRT-1002,DataPeak Solutions,Delta Lake,Standard,2024-07,3833.8,843.44,Yes,958.5
+PRT-1002,DataPeak Solutions,Delta Lake,Enterprise,2024-08,4135.29,909.76,Yes,1033.8
+PRT-1002,DataPeak Solutions,Delta Lake,Enterprise,2024-09,686.88,151.11,No,171.7
+PRT-1002,DataPeak Solutions,Delta Lake,Standard,2024-10,1999.82,439.96,No,500.0
+PRT-1002,DataPeak Solutions,Delta Lake,Standard,2024-11,2811.27,618.48,No,702.8
+PRT-1002,DataPeak Solutions,Delta Lake,Premium,2024-12,3787.08,833.16,Yes,946.8
+PRT-1002,DataPeak Solutions,MLflow,Developer,2023-01,3032.19,303.22,Yes,758.0
+PRT-1002,DataPeak Solutions,MLflow,Enterprise,2023-02,2525.39,252.54,No,631.3
+PRT-1002,DataPeak Solutions,MLflow,Standard,2023-03,242.62,24.26,No,60.7
+PRT-1002,DataPeak Solutions,MLflow,Developer,2023-04,4029.63,402.96,Yes,1007.4
+PRT-1002,DataPeak Solutions,MLflow,Premium,2023-05,787.26,78.73,No,196.8
+PRT-1002,DataPeak Solutions,MLflow,Standard,2023-06,1673.43,167.34,No,418.4
+PRT-1002,DataPeak Solutions,MLflow,Standard,2023-07,854.39,85.44,No,213.6
+PRT-1002,DataPeak Solutions,MLflow,Developer,2023-08,2988.94,298.89,No,747.2
+PRT-1002,DataPeak Solutions,MLflow,Standard,2023-09,3558.26,355.83,Yes,889.6
+PRT-1002,DataPeak Solutions,MLflow,Enterprise,2023-10,2400.72,240.07,No,600.2
+PRT-1002,DataPeak Solutions,MLflow,Enterprise,2023-11,1873.37,187.34,No,468.3
+PRT-1002,DataPeak Solutions,MLflow,Standard,2023-12,4900.5,490.05,Yes,1225.1
+PRT-1002,DataPeak Solutions,MLflow,Enterprise,2024-01,3993.94,399.39,Yes,998.5
+PRT-1002,DataPeak Solutions,MLflow,Standard,2024-02,3004.7,300.47,Yes,751.2
+PRT-1002,DataPeak Solutions,MLflow,Premium,2024-03,4837.0,483.7,Yes,1209.2
+PRT-1002,DataPeak Solutions,MLflow,Developer,2024-04,3620.93,362.09,Yes,905.2
+PRT-1002,DataPeak Solutions,MLflow,Developer,2024-05,894.03,89.4,No,223.5
+PRT-1002,DataPeak Solutions,MLflow,Premium,2024-06,781.49,78.15,No,195.4
+PRT-1002,DataPeak Solutions,MLflow,Enterprise,2024-07,206.27,20.63,No,51.6
+PRT-1002,DataPeak Solutions,MLflow,Developer,2024-08,994.38,99.44,No,248.6
+PRT-1002,DataPeak Solutions,MLflow,Premium,2024-09,1602.78,160.28,No,400.7
+PRT-1002,DataPeak Solutions,MLflow,Premium,2024-10,2094.15,209.42,No,523.5
+PRT-1002,DataPeak Solutions,MLflow,Developer,2024-11,2081.37,208.14,No,520.3
+PRT-1002,DataPeak Solutions,MLflow,Enterprise,2024-12,4370.45,437.05,Yes,1092.6
+PRT-1003,Vertex Systems,Databricks SQL,Developer,2023-01,2826.39,1271.88,No,706.6
+PRT-1003,Vertex Systems,Databricks SQL,Standard,2023-02,2651.11,1193.0,No,662.8
+PRT-1003,Vertex Systems,Databricks SQL,Developer,2023-03,4785.59,2153.52,Yes,1196.4
+PRT-1003,Vertex Systems,Databricks SQL,Standard,2023-04,4565.01,2054.25,Yes,1141.3
+PRT-1003,Vertex Systems,Databricks SQL,Standard,2023-05,2754.05,1239.32,No,688.5
+PRT-1003,Vertex Systems,Databricks SQL,Premium,2023-06,3069.88,1381.45,Yes,767.5
+PRT-1003,Vertex Systems,Databricks SQL,Standard,2023-07,4788.82,2154.97,Yes,1197.2
+PRT-1003,Vertex Systems,Databricks SQL,Premium,2023-08,2812.53,1265.64,No,703.1
+PRT-1003,Vertex Systems,Databricks SQL,Standard,2023-09,4710.35,2119.66,Yes,1177.6
+PRT-1003,Vertex Systems,Databricks SQL,Premium,2023-10,3867.31,1740.29,Yes,966.8
+PRT-1003,Vertex Systems,Databricks SQL,Developer,2023-11,3466.69,1560.01,Yes,866.7
+PRT-1003,Vertex Systems,Databricks SQL,Standard,2023-12,1619.35,728.71,No,404.8
+PRT-1003,Vertex Systems,Databricks SQL,Standard,2024-01,2824.41,1270.98,No,706.1
+PRT-1003,Vertex Systems,Databricks SQL,Developer,2024-02,1474.56,663.55,No,368.6
+PRT-1003,Vertex Systems,Databricks SQL,Developer,2024-03,4484.01,2017.8,Yes,1121.0
+PRT-1003,Vertex Systems,Databricks SQL,Premium,2024-04,4100.97,1845.44,Yes,1025.2
+PRT-1003,Vertex Systems,Databricks SQL,Standard,2024-05,1487.74,669.48,No,371.9
+PRT-1003,Vertex Systems,Databricks SQL,Enterprise,2024-06,4778.8,2150.46,Yes,1194.7
+PRT-1003,Vertex Systems,Databricks SQL,Developer,2024-07,1764.5,794.02,No,441.1
+PRT-1003,Vertex Systems,Databricks SQL,Developer,2024-08,3297.06,1483.68,Yes,824.3
+PRT-1003,Vertex Systems,Databricks SQL,Standard,2024-09,1109.23,499.15,No,277.3
+PRT-1003,Vertex Systems,Databricks SQL,Standard,2024-10,4668.47,2100.81,Yes,1167.1
+PRT-1003,Vertex Systems,Databricks SQL,Premium,2024-11,729.5,328.28,No,182.4
+PRT-1003,Vertex Systems,Databricks SQL,Premium,2024-12,1250.17,562.58,No,312.5
+PRT-1003,Vertex Systems,Delta Lake,Enterprise,2023-01,3207.83,705.72,Yes,802.0
+PRT-1003,Vertex Systems,Delta Lake,Standard,2023-02,545.98,120.12,No,136.5
+PRT-1003,Vertex Systems,Delta Lake,Enterprise,2023-03,3600.92,792.2,Yes,900.2
+PRT-1003,Vertex Systems,Delta Lake,Premium,2023-04,3421.9,752.82,Yes,855.5
+PRT-1003,Vertex Systems,Delta Lake,Premium,2023-05,75.65,16.64,No,18.9
+PRT-1003,Vertex Systems,Delta Lake,Developer,2023-06,2064.19,454.12,No,516.0
+PRT-1003,Vertex Systems,Delta Lake,Premium,2023-07,2413.37,530.94,No,603.3
+PRT-1003,Vertex Systems,Delta Lake,Standard,2023-08,3791.76,834.19,Yes,947.9
+PRT-1003,Vertex Systems,Delta Lake,Enterprise,2023-09,1639.78,360.75,No,409.9
+PRT-1003,Vertex Systems,Delta Lake,Enterprise,2023-10,4544.29,999.74,Yes,1136.1
+PRT-1003,Vertex Systems,Delta Lake,Premium,2023-11,3278.88,721.35,Yes,819.7
+PRT-1003,Vertex Systems,Delta Lake,Enterprise,2023-12,2699.0,593.78,No,674.8
+PRT-1003,Vertex Systems,Delta Lake,Premium,2024-01,4570.49,1005.51,Yes,1142.6
+PRT-1003,Vertex Systems,Delta Lake,Premium,2024-02,2118.53,466.08,No,529.6
+PRT-1003,Vertex Systems,Delta Lake,Enterprise,2024-03,4672.92,1028.04,Yes,1168.2
+PRT-1003,Vertex Systems,Delta Lake,Developer,2024-04,4986.0,1096.92,Yes,1246.5
+PRT-1003,Vertex Systems,Delta Lake,Premium,2024-05,3950.41,869.09,Yes,987.6
+PRT-1003,Vertex Systems,Delta Lake,Standard,2024-06,4686.21,1030.97,Yes,1171.6
+PRT-1003,Vertex Systems,Delta Lake,Enterprise,2024-07,4389.88,965.77,Yes,1097.5
+PRT-1003,Vertex Systems,Delta Lake,Enterprise,2024-08,1527.04,335.95,No,381.8
+PRT-1003,Vertex Systems,Delta Lake,Standard,2024-09,4645.85,1022.09,Yes,1161.5
+PRT-1003,Vertex Systems,Delta Lake,Developer,2024-10,1458.58,320.89,No,364.6
+PRT-1003,Vertex Systems,Delta Lake,Premium,2024-11,4451.84,979.4,Yes,1113.0
+PRT-1003,Vertex Systems,Delta Lake,Developer,2024-12,4262.75,937.8,Yes,1065.7
+PRT-1004,Pinnacle Tech,Delta Lake,Developer,2023-01,854.35,187.96,No,213.6
+PRT-1004,Pinnacle Tech,Delta Lake,Premium,2023-02,3259.01,716.98,Yes,814.8
+PRT-1004,Pinnacle Tech,Delta Lake,Standard,2023-03,119.72,26.34,No,29.9
+PRT-1004,Pinnacle Tech,Delta Lake,Premium,2023-04,3964.3,872.15,Yes,991.1
+PRT-1004,Pinnacle Tech,Delta Lake,Developer,2023-05,918.7,202.11,No,229.7
+PRT-1004,Pinnacle Tech,Delta Lake,Standard,2023-06,4143.6,911.59,Yes,1035.9
+PRT-1004,Pinnacle Tech,Delta Lake,Enterprise,2023-07,479.35,105.46,No,119.8
+PRT-1004,Pinnacle Tech,Delta Lake,Premium,2023-08,964.67,212.23,No,241.2
+PRT-1004,Pinnacle Tech,Delta Lake,Premium,2023-09,2413.4,530.95,No,603.4
+PRT-1004,Pinnacle Tech,Delta Lake,Developer,2023-10,83.81,18.44,No,21.0
+PRT-1004,Pinnacle Tech,Delta Lake,Standard,2023-11,1215.83,267.48,No,304.0
+PRT-1004,Pinnacle Tech,Delta Lake,Standard,2023-12,4772.47,1049.94,Yes,1193.1
+PRT-1004,Pinnacle Tech,Delta Lake,Enterprise,2024-01,2933.18,645.3,No,733.3
+PRT-1004,Pinnacle Tech,Delta Lake,Standard,2024-02,1344.69,295.83,No,336.2
+PRT-1004,Pinnacle Tech,Delta Lake,Enterprise,2024-03,3479.2,765.42,Yes,869.8
+PRT-1004,Pinnacle Tech,Delta Lake,Developer,2024-04,3355.54,738.22,Yes,838.9
+PRT-1004,Pinnacle Tech,Delta Lake,Developer,2024-05,1568.69,345.11,No,392.2
+PRT-1004,Pinnacle Tech,Delta Lake,Standard,2024-06,3446.06,758.13,Yes,861.5
+PRT-1004,Pinnacle Tech,Delta Lake,Standard,2024-07,3466.94,762.73,Yes,866.7
+PRT-1004,Pinnacle Tech,Delta Lake,Premium,2024-08,1869.34,411.25,No,467.3
+PRT-1004,Pinnacle Tech,Delta Lake,Premium,2024-09,1134.69,249.63,No,283.7
+PRT-1004,Pinnacle Tech,Delta Lake,Developer,2024-10,2417.0,531.74,No,604.2
+PRT-1004,Pinnacle Tech,Delta Lake,Standard,2024-11,3751.29,825.28,Yes,937.8
+PRT-1004,Pinnacle Tech,Delta Lake,Developer,2024-12,2108.44,463.86,No,527.1
+PRT-1004,Pinnacle Tech,Databricks Runtime,Premium,2023-01,3798.89,2089.39,Yes,949.7
+PRT-1004,Pinnacle Tech,Databricks Runtime,Enterprise,2023-02,3821.21,2101.67,Yes,955.3
+PRT-1004,Pinnacle Tech,Databricks Runtime,Standard,2023-03,2651.26,1458.19,No,662.8
+PRT-1004,Pinnacle Tech,Databricks Runtime,Enterprise,2023-04,436.61,240.14,No,109.2
+PRT-1004,Pinnacle Tech,Databricks Runtime,Premium,2023-05,355.7,195.64,No,88.9
+PRT-1004,Pinnacle Tech,Databricks Runtime,Premium,2023-06,2884.87,1586.68,No,721.2
+PRT-1004,Pinnacle Tech,Databricks Runtime,Developer,2023-07,864.46,475.45,No,216.1
+PRT-1004,Pinnacle Tech,Databricks Runtime,Premium,2023-08,625.39,343.96,No,156.3
+PRT-1004,Pinnacle Tech,Databricks Runtime,Developer,2023-09,3598.74,1979.31,Yes,899.7
+PRT-1004,Pinnacle Tech,Databricks Runtime,Developer,2023-10,500.16,275.09,No,125.0
+PRT-1004,Pinnacle Tech,Databricks Runtime,Developer,2023-11,4053.03,2229.17,Yes,1013.3
+PRT-1004,Pinnacle Tech,Databricks Runtime,Developer,2023-12,703.12,386.72,No,175.8
+PRT-1004,Pinnacle Tech,Databricks Runtime,Enterprise,2024-01,2311.15,1271.13,No,577.8
+PRT-1004,Pinnacle Tech,Databricks Runtime,Standard,2024-02,2816.05,1548.83,No,704.0
+PRT-1004,Pinnacle Tech,Databricks Runtime,Developer,2024-03,3630.24,1996.63,Yes,907.6
+PRT-1004,Pinnacle Tech,Databricks Runtime,Enterprise,2024-04,1309.56,720.26,No,327.4
+PRT-1004,Pinnacle Tech,Databricks Runtime,Enterprise,2024-05,3741.73,2057.95,Yes,935.4
+PRT-1004,Pinnacle Tech,Databricks Runtime,Standard,2024-06,274.18,150.8,No,68.5
+PRT-1004,Pinnacle Tech,Databricks Runtime,Enterprise,2024-07,3516.91,1934.3,Yes,879.2
+PRT-1004,Pinnacle Tech,Databricks Runtime,Enterprise,2024-08,4676.18,2571.9,Yes,1169.0
+PRT-1004,Pinnacle Tech,Databricks Runtime,Developer,2024-09,4931.38,2712.26,Yes,1232.8
+PRT-1004,Pinnacle Tech,Databricks Runtime,Developer,2024-10,207.09,113.9,No,51.8
+PRT-1004,Pinnacle Tech,Databricks Runtime,Premium,2024-11,940.91,517.5,No,235.2
+PRT-1004,Pinnacle Tech,Databricks Runtime,Developer,2024-12,3840.85,2112.47,Yes,960.2
+PRT-1004,Pinnacle Tech,MLflow,Developer,2023-01,1903.58,190.36,No,475.9
+PRT-1004,Pinnacle Tech,MLflow,Developer,2023-02,2270.26,227.03,No,567.6
+PRT-1004,Pinnacle Tech,MLflow,Premium,2023-03,1909.45,190.95,No,477.4
+PRT-1004,Pinnacle Tech,MLflow,Standard,2023-04,3284.99,328.5,Yes,821.2
+PRT-1004,Pinnacle Tech,MLflow,Developer,2023-05,637.23,63.72,No,159.3
+PRT-1004,Pinnacle Tech,MLflow,Premium,2023-06,2667.77,266.78,No,666.9
+PRT-1004,Pinnacle Tech,MLflow,Enterprise,2023-07,4182.37,418.24,Yes,1045.6
+PRT-1004,Pinnacle Tech,MLflow,Developer,2023-08,4893.53,489.35,Yes,1223.4
+PRT-1004,Pinnacle Tech,MLflow,Developer,2023-09,3383.82,338.38,Yes,846.0
+PRT-1004,Pinnacle Tech,MLflow,Premium,2023-10,2683.07,268.31,No,670.8
+PRT-1004,Pinnacle Tech,MLflow,Standard,2023-11,1275.18,127.52,No,318.8
+PRT-1004,Pinnacle Tech,MLflow,Premium,2023-12,817.85,81.79,No,204.5
+PRT-1004,Pinnacle Tech,MLflow,Enterprise,2024-01,4690.18,469.02,Yes,1172.5
+PRT-1004,Pinnacle Tech,MLflow,Developer,2024-02,209.48,20.95,No,52.4
+PRT-1004,Pinnacle Tech,MLflow,Enterprise,2024-03,3093.87,309.39,Yes,773.5
+PRT-1004,Pinnacle Tech,MLflow,Enterprise,2024-04,1241.3,124.13,No,310.3
+PRT-1004,Pinnacle Tech,MLflow,Enterprise,2024-05,549.44,54.94,No,137.4
+PRT-1004,Pinnacle Tech,MLflow,Enterprise,2024-06,2259.88,225.99,No,565.0
+PRT-1004,Pinnacle Tech,MLflow,Enterprise,2024-07,1261.43,126.14,No,315.4
+PRT-1004,Pinnacle Tech,MLflow,Premium,2024-08,2041.21,204.12,No,510.3
+PRT-1004,Pinnacle Tech,MLflow,Enterprise,2024-09,2721.81,272.18,No,680.5
+PRT-1004,Pinnacle Tech,MLflow,Standard,2024-10,743.67,74.37,No,185.9
+PRT-1004,Pinnacle Tech,MLflow,Standard,2024-11,1209.1,120.91,No,302.3
+PRT-1004,Pinnacle Tech,MLflow,Standard,2024-12,2908.5,290.85,No,727.1
+PRT-1005,Axiom Cloud,MLflow,Premium,2023-01,4929.19,492.92,Yes,1232.3
+PRT-1005,Axiom Cloud,MLflow,Standard,2023-02,2097.12,209.71,No,524.3
+PRT-1005,Axiom Cloud,MLflow,Premium,2023-03,351.74,35.17,No,87.9
+PRT-1005,Axiom Cloud,MLflow,Developer,2023-04,3148.67,314.87,Yes,787.2
+PRT-1005,Axiom Cloud,MLflow,Enterprise,2023-05,2801.46,280.15,No,700.4
+PRT-1005,Axiom Cloud,MLflow,Developer,2023-06,4862.84,486.28,Yes,1215.7
+PRT-1005,Axiom Cloud,MLflow,Standard,2023-07,3939.73,393.97,Yes,984.9
+PRT-1005,Axiom Cloud,MLflow,Developer,2023-08,3496.73,349.67,Yes,874.2
+PRT-1005,Axiom Cloud,MLflow,Developer,2023-09,788.63,78.86,No,197.2
+PRT-1005,Axiom Cloud,MLflow,Developer,2023-10,960.2,96.02,No,240.1
+PRT-1005,Axiom Cloud,MLflow,Premium,2023-11,1242.79,124.28,No,310.7
+PRT-1005,Axiom Cloud,MLflow,Premium,2023-12,1538.65,153.87,No,384.7
+PRT-1005,Axiom Cloud,MLflow,Enterprise,2024-01,4038.59,403.86,Yes,1009.6
+PRT-1005,Axiom Cloud,MLflow,Developer,2024-02,2833.81,283.38,No,708.5
+PRT-1005,Axiom Cloud,MLflow,Premium,2024-03,2808.57,280.86,No,702.1
+PRT-1005,Axiom Cloud,MLflow,Standard,2024-04,1972.67,197.27,No,493.2
+PRT-1005,Axiom Cloud,MLflow,Enterprise,2024-05,1056.52,105.65,No,264.1
+PRT-1005,Axiom Cloud,MLflow,Standard,2024-06,4615.02,461.5,Yes,1153.8
+PRT-1005,Axiom Cloud,MLflow,Premium,2024-07,507.7,50.77,No,126.9
+PRT-1005,Axiom Cloud,MLflow,Developer,2024-08,305.11,30.51,No,76.3
+PRT-1005,Axiom Cloud,MLflow,Enterprise,2024-09,3384.68,338.47,Yes,846.2
+PRT-1005,Axiom Cloud,MLflow,Premium,2024-10,4374.42,437.44,Yes,1093.6
+PRT-1005,Axiom Cloud,MLflow,Premium,2024-11,4033.02,403.3,Yes,1008.3
+PRT-1005,Axiom Cloud,MLflow,Standard,2024-12,2423.0,242.3,No,605.8
+PRT-1005,Axiom Cloud,Delta Lake,Enterprise,2023-01,1550.78,341.17,No,387.7
+PRT-1005,Axiom Cloud,Delta Lake,Premium,2023-02,1098.45,241.66,No,274.6
+PRT-1005,Axiom Cloud,Delta Lake,Enterprise,2023-03,4812.28,1058.7,Yes,1203.1
+PRT-1005,Axiom Cloud,Delta Lake,Developer,2023-04,3747.05,824.35,Yes,936.8
+PRT-1005,Axiom Cloud,Delta Lake,Premium,2023-05,4576.48,1006.83,Yes,1144.1
+PRT-1005,Axiom Cloud,Delta Lake,Premium,2023-06,2013.33,442.93,No,503.3
+PRT-1005,Axiom Cloud,Delta Lake,Standard,2023-07,2782.79,612.21,No,695.7
+PRT-1005,Axiom Cloud,Delta Lake,Standard,2023-08,1934.28,425.54,No,483.6
+PRT-1005,Axiom Cloud,Delta Lake,Standard,2023-09,1576.69,346.87,No,394.2
+PRT-1005,Axiom Cloud,Delta Lake,Developer,2023-10,2588.44,569.46,No,647.1
+PRT-1005,Axiom Cloud,Delta Lake,Developer,2023-11,2356.72,518.48,No,589.2
+PRT-1005,Axiom Cloud,Delta Lake,Standard,2023-12,3820.06,840.41,Yes,955.0
+PRT-1005,Axiom Cloud,Delta Lake,Standard,2024-01,4575.94,1006.71,Yes,1144.0
+PRT-1005,Axiom Cloud,Delta Lake,Enterprise,2024-02,1598.96,351.77,No,399.7
+PRT-1005,Axiom Cloud,Delta Lake,Premium,2024-03,2834.5,623.59,No,708.6
+PRT-1005,Axiom Cloud,Delta Lake,Enterprise,2024-04,3719.2,818.22,Yes,929.8
+PRT-1005,Axiom Cloud,Delta Lake,Developer,2024-05,1340.83,294.98,No,335.2
+PRT-1005,Axiom Cloud,Delta Lake,Premium,2024-06,1511.2,332.46,No,377.8
+PRT-1005,Axiom Cloud,Delta Lake,Developer,2024-07,1682.83,370.22,No,420.7
+PRT-1005,Axiom Cloud,Delta Lake,Premium,2024-08,2870.46,631.5,No,717.6
+PRT-1005,Axiom Cloud,Delta Lake,Standard,2024-09,2521.54,554.74,No,630.4
+PRT-1005,Axiom Cloud,Delta Lake,Developer,2024-10,1323.77,291.23,No,330.9
+PRT-1005,Axiom Cloud,Delta Lake,Developer,2024-11,4834.22,1063.53,Yes,1208.6
+PRT-1005,Axiom Cloud,Delta Lake,Standard,2024-12,2331.1,512.84,No,582.8
+PRT-1006,Quantum Leap IT,Delta Lake,Enterprise,2023-01,2467.17,542.78,No,616.8
+PRT-1006,Quantum Leap IT,Delta Lake,Enterprise,2023-02,2643.52,581.57,No,660.9
+PRT-1006,Quantum Leap IT,Delta Lake,Enterprise,2023-03,4728.68,1040.31,Yes,1182.2
+PRT-1006,Quantum Leap IT,Delta Lake,Developer,2023-04,3833.48,843.37,Yes,958.4
+PRT-1006,Quantum Leap IT,Delta Lake,Premium,2023-05,730.58,160.73,No,182.6
+PRT-1006,Quantum Leap IT,Delta Lake,Premium,2023-06,386.44,85.02,No,96.6
+PRT-1006,Quantum Leap IT,Delta Lake,Developer,2023-07,95.25,20.96,No,23.8
+PRT-1006,Quantum Leap IT,Delta Lake,Developer,2023-08,1897.34,417.41,No,474.3
+PRT-1006,Quantum Leap IT,Delta Lake,Enterprise,2023-09,3313.46,728.96,Yes,828.4
+PRT-1006,Quantum Leap IT,Delta Lake,Developer,2023-10,82.73,18.2,No,20.7
+PRT-1006,Quantum Leap IT,Delta Lake,Standard,2023-11,108.66,23.91,No,27.2
+PRT-1006,Quantum Leap IT,Delta Lake,Standard,2023-12,2701.9,594.42,No,675.5
+PRT-1006,Quantum Leap IT,Delta Lake,Developer,2024-01,134.86,29.67,No,33.7
+PRT-1006,Quantum Leap IT,Delta Lake,Premium,2024-02,4040.53,888.92,Yes,1010.1
+PRT-1006,Quantum Leap IT,Delta Lake,Enterprise,2024-03,579.73,127.54,No,144.9
+PRT-1006,Quantum Leap IT,Delta Lake,Premium,2024-04,2645.71,582.06,No,661.4
+PRT-1006,Quantum Leap IT,Delta Lake,Standard,2024-05,1000.06,220.01,No,250.0
+PRT-1006,Quantum Leap IT,Delta Lake,Standard,2024-06,4085.31,898.77,Yes,1021.3
+PRT-1006,Quantum Leap IT,Delta Lake,Enterprise,2024-07,3984.93,876.68,Yes,996.2
+PRT-1006,Quantum Leap IT,Delta Lake,Developer,2024-08,1896.61,417.25,No,474.2
+PRT-1006,Quantum Leap IT,Delta Lake,Premium,2024-09,2322.04,510.85,No,580.5
+PRT-1006,Quantum Leap IT,Delta Lake,Premium,2024-10,4951.65,1089.36,Yes,1237.9
+PRT-1006,Quantum Leap IT,Delta Lake,Enterprise,2024-11,1534.87,337.67,No,383.7
+PRT-1006,Quantum Leap IT,Delta Lake,Enterprise,2024-12,3285.99,722.92,Yes,821.5
+PRT-1006,Quantum Leap IT,Databricks SQL,Developer,2023-01,512.83,230.77,No,128.2
+PRT-1006,Quantum Leap IT,Databricks SQL,Developer,2023-02,1916.99,862.65,No,479.2
+PRT-1006,Quantum Leap IT,Databricks SQL,Enterprise,2023-03,327.77,147.5,No,81.9
+PRT-1006,Quantum Leap IT,Databricks SQL,Enterprise,2023-04,3529.08,1588.09,Yes,882.3
+PRT-1006,Quantum Leap IT,Databricks SQL,Developer,2023-05,2524.3,1135.94,No,631.1
+PRT-1006,Quantum Leap IT,Databricks SQL,Standard,2023-06,3242.29,1459.03,Yes,810.6
+PRT-1006,Quantum Leap IT,Databricks SQL,Enterprise,2023-07,2850.99,1282.95,No,712.7
+PRT-1006,Quantum Leap IT,Databricks SQL,Enterprise,2023-08,4479.22,2015.65,Yes,1119.8
+PRT-1006,Quantum Leap IT,Databricks SQL,Developer,2023-09,1187.34,534.3,No,296.8
+PRT-1006,Quantum Leap IT,Databricks SQL,Enterprise,2023-10,1391.92,626.36,No,348.0
+PRT-1006,Quantum Leap IT,Databricks SQL,Standard,2023-11,3437.92,1547.06,Yes,859.5
+PRT-1006,Quantum Leap IT,Databricks SQL,Enterprise,2023-12,4501.59,2025.72,Yes,1125.4
+PRT-1006,Quantum Leap IT,Databricks SQL,Standard,2024-01,937.8,422.01,No,234.4
+PRT-1006,Quantum Leap IT,Databricks SQL,Premium,2024-02,127.51,57.38,No,31.9
+PRT-1006,Quantum Leap IT,Databricks SQL,Developer,2024-03,2955.83,1330.12,No,739.0
+PRT-1006,Quantum Leap IT,Databricks SQL,Standard,2024-04,4647.93,2091.57,Yes,1162.0
+PRT-1006,Quantum Leap IT,Databricks SQL,Premium,2024-05,854.13,384.36,No,213.5
+PRT-1006,Quantum Leap IT,Databricks SQL,Developer,2024-06,2855.14,1284.81,No,713.8
+PRT-1006,Quantum Leap IT,Databricks SQL,Standard,2024-07,3401.32,1530.59,Yes,850.3
+PRT-1006,Quantum Leap IT,Databricks SQL,Premium,2024-08,1950.04,877.52,No,487.5
+PRT-1006,Quantum Leap IT,Databricks SQL,Enterprise,2024-09,3962.97,1783.34,Yes,990.7
+PRT-1006,Quantum Leap IT,Databricks SQL,Standard,2024-10,2528.92,1138.01,No,632.2
+PRT-1006,Quantum Leap IT,Databricks SQL,Developer,2024-11,315.8,142.11,No,79.0
+PRT-1006,Quantum Leap IT,Databricks SQL,Enterprise,2024-12,1199.11,539.6,No,299.8
+PRT-1007,SkyNet Integrations,Databricks SQL,Standard,2023-01,4846.16,2180.77,Yes,1211.5
+PRT-1007,SkyNet Integrations,Databricks SQL,Standard,2023-02,196.65,88.49,No,49.2
+PRT-1007,SkyNet Integrations,Databricks SQL,Developer,2023-03,3928.56,1767.85,Yes,982.1
+PRT-1007,SkyNet Integrations,Databricks SQL,Standard,2023-04,2478.49,1115.32,No,619.6
+PRT-1007,SkyNet Integrations,Databricks SQL,Developer,2023-05,2787.54,1254.39,No,696.9
+PRT-1007,SkyNet Integrations,Databricks SQL,Developer,2023-06,2187.65,984.44,No,546.9
+PRT-1007,SkyNet Integrations,Databricks SQL,Standard,2023-07,474.19,213.39,No,118.5
+PRT-1007,SkyNet Integrations,Databricks SQL,Enterprise,2023-08,4000.37,1800.17,Yes,1000.1
+PRT-1007,SkyNet Integrations,Databricks SQL,Premium,2023-09,456.09,205.24,No,114.0
+PRT-1007,SkyNet Integrations,Databricks SQL,Premium,2023-10,1931.0,868.95,No,482.8
+PRT-1007,SkyNet Integrations,Databricks SQL,Standard,2023-11,3711.29,1670.08,Yes,927.8
+PRT-1007,SkyNet Integrations,Databricks SQL,Enterprise,2023-12,1835.47,825.96,No,458.9
+PRT-1007,SkyNet Integrations,Databricks SQL,Standard,2024-01,75.72,34.07,No,18.9
+PRT-1007,SkyNet Integrations,Databricks SQL,Standard,2024-02,2251.44,1013.15,No,562.9
+PRT-1007,SkyNet Integrations,Databricks SQL,Enterprise,2024-03,556.05,250.22,No,139.0
+PRT-1007,SkyNet Integrations,Databricks SQL,Developer,2024-04,977.59,439.92,No,244.4
+PRT-1007,SkyNet Integrations,Databricks SQL,Developer,2024-05,2807.08,1263.19,No,701.8
+PRT-1007,SkyNet Integrations,Databricks SQL,Enterprise,2024-06,561.3,252.58,No,140.3
+PRT-1007,SkyNet Integrations,Databricks SQL,Enterprise,2024-07,1801.88,810.85,No,450.5
+PRT-1007,SkyNet Integrations,Databricks SQL,Standard,2024-08,3004.78,1352.15,Yes,751.2
+PRT-1007,SkyNet Integrations,Databricks SQL,Enterprise,2024-09,4325.4,1946.43,Yes,1081.3
+PRT-1007,SkyNet Integrations,Databricks SQL,Developer,2024-10,1494.64,672.59,No,373.7
+PRT-1007,SkyNet Integrations,Databricks SQL,Premium,2024-11,3906.89,1758.1,Yes,976.7
+PRT-1007,SkyNet Integrations,Databricks SQL,Premium,2024-12,2881.2,1296.54,No,720.3
+PRT-1007,SkyNet Integrations,Workflows,Premium,2023-01,3442.31,516.35,Yes,860.6
+PRT-1007,SkyNet Integrations,Workflows,Standard,2023-02,737.26,110.59,No,184.3
+PRT-1007,SkyNet Integrations,Workflows,Premium,2023-03,1378.61,206.79,No,344.7
+PRT-1007,SkyNet Integrations,Workflows,Developer,2023-04,363.17,54.48,No,90.8
+PRT-1007,SkyNet Integrations,Workflows,Standard,2023-05,1416.01,212.4,No,354.0
+PRT-1007,SkyNet Integrations,Workflows,Enterprise,2023-06,2446.95,367.04,No,611.7
+PRT-1007,SkyNet Integrations,Workflows,Premium,2023-07,1837.57,275.64,No,459.4
+PRT-1007,SkyNet Integrations,Workflows,Developer,2023-08,3618.45,542.77,Yes,904.6
+PRT-1007,SkyNet Integrations,Workflows,Premium,2023-09,2989.34,448.4,No,747.3
+PRT-1007,SkyNet Integrations,Workflows,Premium,2023-10,2316.42,347.46,No,579.1
+PRT-1007,SkyNet Integrations,Workflows,Developer,2023-11,1558.06,233.71,No,389.5
+PRT-1007,SkyNet Integrations,Workflows,Developer,2023-12,1694.48,254.17,No,423.6
+PRT-1007,SkyNet Integrations,Workflows,Standard,2024-01,4030.18,604.53,Yes,1007.5
+PRT-1007,SkyNet Integrations,Workflows,Developer,2024-02,2229.1,334.36,No,557.3
+PRT-1007,SkyNet Integrations,Workflows,Premium,2024-03,4086.6,612.99,Yes,1021.6
+PRT-1007,SkyNet Integrations,Workflows,Premium,2024-04,1537.15,230.57,No,384.3
+PRT-1007,SkyNet Integrations,Workflows,Premium,2024-05,2421.1,363.16,No,605.3
+PRT-1007,SkyNet Integrations,Workflows,Standard,2024-06,4824.64,723.7,Yes,1206.2
+PRT-1007,SkyNet Integrations,Workflows,Developer,2024-07,1492.67,223.9,No,373.2
+PRT-1007,SkyNet Integrations,Workflows,Premium,2024-08,4840.43,726.06,Yes,1210.1
+PRT-1007,SkyNet Integrations,Workflows,Standard,2024-09,1663.14,249.47,No,415.8
+PRT-1007,SkyNet Integrations,Workflows,Developer,2024-10,4091.65,613.75,Yes,1022.9
+PRT-1007,SkyNet Integrations,Workflows,Premium,2024-11,1856.83,278.52,No,464.2
+PRT-1007,SkyNet Integrations,Workflows,Premium,2024-12,2981.52,447.23,No,745.4
+PRT-1007,SkyNet Integrations,Unity Catalog,Enterprise,2023-01,3424.48,1027.34,Yes,856.1
+PRT-1007,SkyNet Integrations,Unity Catalog,Developer,2023-02,4767.37,1430.21,Yes,1191.8
+PRT-1007,SkyNet Integrations,Unity Catalog,Premium,2023-03,4717.73,1415.32,Yes,1179.4
+PRT-1007,SkyNet Integrations,Unity Catalog,Standard,2023-04,2220.35,666.1,No,555.1
+PRT-1007,SkyNet Integrations,Unity Catalog,Enterprise,2023-05,4164.84,1249.45,Yes,1041.2
+PRT-1007,SkyNet Integrations,Unity Catalog,Developer,2023-06,4103.88,1231.16,Yes,1026.0
+PRT-1007,SkyNet Integrations,Unity Catalog,Premium,2023-07,3381.24,1014.37,Yes,845.3
+PRT-1007,SkyNet Integrations,Unity Catalog,Premium,2023-08,3185.01,955.5,Yes,796.3
+PRT-1007,SkyNet Integrations,Unity Catalog,Premium,2023-09,1300.77,390.23,No,325.2
+PRT-1007,SkyNet Integrations,Unity Catalog,Developer,2023-10,3590.42,1077.13,Yes,897.6
+PRT-1007,SkyNet Integrations,Unity Catalog,Developer,2023-11,416.13,124.84,No,104.0
+PRT-1007,SkyNet Integrations,Unity Catalog,Developer,2023-12,2932.11,879.63,No,733.0
+PRT-1007,SkyNet Integrations,Unity Catalog,Standard,2024-01,2741.04,822.31,No,685.3
+PRT-1007,SkyNet Integrations,Unity Catalog,Enterprise,2024-02,3523.09,1056.93,Yes,880.8
+PRT-1007,SkyNet Integrations,Unity Catalog,Premium,2024-03,591.38,177.41,No,147.8
+PRT-1007,SkyNet Integrations,Unity Catalog,Standard,2024-04,3305.13,991.54,Yes,826.3
+PRT-1007,SkyNet Integrations,Unity Catalog,Enterprise,2024-05,873.38,262.01,No,218.3
+PRT-1007,SkyNet Integrations,Unity Catalog,Developer,2024-06,2837.94,851.38,No,709.5
+PRT-1007,SkyNet Integrations,Unity Catalog,Standard,2024-07,4835.72,1450.72,Yes,1208.9
+PRT-1007,SkyNet Integrations,Unity Catalog,Developer,2024-08,4830.3,1449.09,Yes,1207.6
+PRT-1007,SkyNet Integrations,Unity Catalog,Enterprise,2024-09,574.43,172.33,No,143.6
+PRT-1007,SkyNet Integrations,Unity Catalog,Premium,2024-10,1330.75,399.22,No,332.7
+PRT-1007,SkyNet Integrations,Unity Catalog,Developer,2024-11,2256.6,676.98,No,564.1
+PRT-1007,SkyNet Integrations,Unity Catalog,Premium,2024-12,2342.16,702.65,No,585.5
+PRT-1008,BluePath Partners,Databricks Runtime,Enterprise,2023-01,1512.39,831.81,No,378.1
+PRT-1008,BluePath Partners,Databricks Runtime,Premium,2023-02,624.54,343.5,No,156.1
+PRT-1008,BluePath Partners,Databricks Runtime,Standard,2023-03,1774.23,975.83,No,443.6
+PRT-1008,BluePath Partners,Databricks Runtime,Premium,2023-04,2303.9,1267.15,No,576.0
+PRT-1008,BluePath Partners,Databricks Runtime,Standard,2023-05,2629.52,1446.24,No,657.4
+PRT-1008,BluePath Partners,Databricks Runtime,Developer,2023-06,2407.0,1323.85,No,601.8
+PRT-1008,BluePath Partners,Databricks Runtime,Developer,2023-07,3623.87,1993.13,Yes,906.0
+PRT-1008,BluePath Partners,Databricks Runtime,Standard,2023-08,1628.6,895.73,No,407.1
+PRT-1008,BluePath Partners,Databricks Runtime,Enterprise,2023-09,271.18,149.15,No,67.8
+PRT-1008,BluePath Partners,Databricks Runtime,Standard,2023-10,161.8,88.99,No,40.5
+PRT-1008,BluePath Partners,Databricks Runtime,Premium,2023-11,3257.45,1791.6,Yes,814.4
+PRT-1008,BluePath Partners,Databricks Runtime,Premium,2023-12,4653.12,2559.22,Yes,1163.3
+PRT-1008,BluePath Partners,Databricks Runtime,Premium,2024-01,2604.17,1432.29,No,651.0
+PRT-1008,BluePath Partners,Databricks Runtime,Developer,2024-02,1688.4,928.62,No,422.1
+PRT-1008,BluePath Partners,Databricks Runtime,Premium,2024-03,4794.39,2636.91,Yes,1198.6
+PRT-1008,BluePath Partners,Databricks Runtime,Premium,2024-04,3998.89,2199.39,Yes,999.7
+PRT-1008,BluePath Partners,Databricks Runtime,Developer,2024-05,972.62,534.94,No,243.2
+PRT-1008,BluePath Partners,Databricks Runtime,Premium,2024-06,2008.13,1104.47,No,502.0
+PRT-1008,BluePath Partners,Databricks Runtime,Developer,2024-07,2275.4,1251.47,No,568.9
+PRT-1008,BluePath Partners,Databricks Runtime,Premium,2024-08,1974.74,1086.11,No,493.7
+PRT-1008,BluePath Partners,Databricks Runtime,Enterprise,2024-09,1068.63,587.75,No,267.2
+PRT-1008,BluePath Partners,Databricks Runtime,Premium,2024-10,2907.87,1599.33,No,727.0
+PRT-1008,BluePath Partners,Databricks Runtime,Premium,2024-11,1860.68,1023.37,No,465.2
+PRT-1008,BluePath Partners,Databricks Runtime,Standard,2024-12,2314.87,1273.18,No,578.7
+PRT-1008,BluePath Partners,Unity Catalog,Developer,2023-01,3369.97,1010.99,Yes,842.5
+PRT-1008,BluePath Partners,Unity Catalog,Standard,2023-02,2662.19,798.66,No,665.5
+PRT-1008,BluePath Partners,Unity Catalog,Developer,2023-03,3005.01,901.5,Yes,751.3
+PRT-1008,BluePath Partners,Unity Catalog,Standard,2023-04,2955.67,886.7,No,738.9
+PRT-1008,BluePath Partners,Unity Catalog,Developer,2023-05,1792.33,537.7,No,448.1
+PRT-1008,BluePath Partners,Unity Catalog,Standard,2023-06,3105.95,931.78,Yes,776.5
+PRT-1008,BluePath Partners,Unity Catalog,Enterprise,2023-07,4597.48,1379.24,Yes,1149.4
+PRT-1008,BluePath Partners,Unity Catalog,Standard,2023-08,3376.94,1013.08,Yes,844.2
+PRT-1008,BluePath Partners,Unity Catalog,Standard,2023-09,633.42,190.03,No,158.4
+PRT-1008,BluePath Partners,Unity Catalog,Standard,2023-10,628.9,188.67,No,157.2
+PRT-1008,BluePath Partners,Unity Catalog,Developer,2023-11,3482.51,1044.75,Yes,870.6
+PRT-1008,BluePath Partners,Unity Catalog,Premium,2023-12,2120.28,636.08,No,530.1
+PRT-1008,BluePath Partners,Unity Catalog,Developer,2024-01,2895.29,868.59,No,723.8
+PRT-1008,BluePath Partners,Unity Catalog,Premium,2024-02,969.48,290.84,No,242.4
+PRT-1008,BluePath Partners,Unity Catalog,Developer,2024-03,2796.82,839.05,No,699.2
+PRT-1008,BluePath Partners,Unity Catalog,Premium,2024-04,1479.73,443.92,No,369.9
+PRT-1008,BluePath Partners,Unity Catalog,Developer,2024-05,1607.17,482.15,No,401.8
+PRT-1008,BluePath Partners,Unity Catalog,Standard,2024-06,3116.08,934.82,Yes,779.0
+PRT-1008,BluePath Partners,Unity Catalog,Developer,2024-07,4761.62,1428.49,Yes,1190.4
+PRT-1008,BluePath Partners,Unity Catalog,Developer,2024-08,725.85,217.75,No,181.5
+PRT-1008,BluePath Partners,Unity Catalog,Developer,2024-09,4820.95,1446.28,Yes,1205.2
+PRT-1008,BluePath Partners,Unity Catalog,Developer,2024-10,2075.22,622.57,No,518.8
+PRT-1008,BluePath Partners,Unity Catalog,Developer,2024-11,2107.37,632.21,No,526.8
+PRT-1008,BluePath Partners,Unity Catalog,Enterprise,2024-12,2469.06,740.72,No,617.3
+PRT-1008,BluePath Partners,Workflows,Premium,2023-01,2848.72,427.31,No,712.2
+PRT-1008,BluePath Partners,Workflows,Standard,2023-02,1495.85,224.38,No,374.0
+PRT-1008,BluePath Partners,Workflows,Standard,2023-03,1162.97,174.45,No,290.7
+PRT-1008,BluePath Partners,Workflows,Developer,2023-04,882.63,132.39,No,220.7
+PRT-1008,BluePath Partners,Workflows,Developer,2023-05,2849.97,427.5,No,712.5
+PRT-1008,BluePath Partners,Workflows,Enterprise,2023-06,2771.14,415.67,No,692.8
+PRT-1008,BluePath Partners,Workflows,Standard,2023-07,2884.93,432.74,No,721.2
+PRT-1008,BluePath Partners,Workflows,Standard,2023-08,3886.81,583.02,Yes,971.7
+PRT-1008,BluePath Partners,Workflows,Enterprise,2023-09,2733.11,409.97,No,683.3
+PRT-1008,BluePath Partners,Workflows,Developer,2023-10,3812.02,571.8,Yes,953.0
+PRT-1008,BluePath Partners,Workflows,Developer,2023-11,2754.45,413.17,No,688.6
+PRT-1008,BluePath Partners,Workflows,Premium,2023-12,556.96,83.54,No,139.2
+PRT-1008,BluePath Partners,Workflows,Enterprise,2024-01,1523.66,228.55,No,380.9
+PRT-1008,BluePath Partners,Workflows,Standard,2024-02,2276.18,341.43,No,569.0
+PRT-1008,BluePath Partners,Workflows,Enterprise,2024-03,4317.89,647.68,Yes,1079.5
+PRT-1008,BluePath Partners,Workflows,Enterprise,2024-04,2223.4,333.51,No,555.9
+PRT-1008,BluePath Partners,Workflows,Premium,2024-05,3889.38,583.41,Yes,972.3
+PRT-1008,BluePath Partners,Workflows,Standard,2024-06,1088.9,163.34,No,272.2
+PRT-1008,BluePath Partners,Workflows,Developer,2024-07,4312.19,646.83,Yes,1078.0
+PRT-1008,BluePath Partners,Workflows,Premium,2024-08,871.61,130.74,No,217.9
+PRT-1008,BluePath Partners,Workflows,Premium,2024-09,3935.0,590.25,Yes,983.8
+PRT-1008,BluePath Partners,Workflows,Standard,2024-10,4036.93,605.54,Yes,1009.2
+PRT-1008,BluePath Partners,Workflows,Premium,2024-11,2684.79,402.72,No,671.2
+PRT-1008,BluePath Partners,Workflows,Standard,2024-12,1652.09,247.81,No,413.0
+PRT-1009,Elevate Digital,Databricks SQL,Developer,2023-01,721.17,324.53,No,180.3
+PRT-1009,Elevate Digital,Databricks SQL,Standard,2023-02,4597.91,2069.06,Yes,1149.5
+PRT-1009,Elevate Digital,Databricks SQL,Premium,2023-03,4341.89,1953.85,Yes,1085.5
+PRT-1009,Elevate Digital,Databricks SQL,Premium,2023-04,3522.06,1584.93,Yes,880.5
+PRT-1009,Elevate Digital,Databricks SQL,Standard,2023-05,1285.9,578.66,No,321.5
+PRT-1009,Elevate Digital,Databricks SQL,Developer,2023-06,4150.98,1867.94,Yes,1037.7
+PRT-1009,Elevate Digital,Databricks SQL,Standard,2023-07,2472.82,1112.77,No,618.2
+PRT-1009,Elevate Digital,Databricks SQL,Developer,2023-08,3157.67,1420.95,Yes,789.4
+PRT-1009,Elevate Digital,Databricks SQL,Enterprise,2023-09,2287.36,1029.31,No,571.8
+PRT-1009,Elevate Digital,Databricks SQL,Standard,2023-10,2044.11,919.85,No,511.0
+PRT-1009,Elevate Digital,Databricks SQL,Standard,2023-11,3488.78,1569.95,Yes,872.2
+PRT-1009,Elevate Digital,Databricks SQL,Developer,2023-12,2300.74,1035.33,No,575.2
+PRT-1009,Elevate Digital,Databricks SQL,Enterprise,2024-01,1670.08,751.54,No,417.5
+PRT-1009,Elevate Digital,Databricks SQL,Enterprise,2024-02,4351.09,1957.99,Yes,1087.8
+PRT-1009,Elevate Digital,Databricks SQL,Developer,2024-03,3668.11,1650.65,Yes,917.0
+PRT-1009,Elevate Digital,Databricks SQL,Standard,2024-04,3192.46,1436.61,Yes,798.1
+PRT-1009,Elevate Digital,Databricks SQL,Developer,2024-05,4258.03,1916.11,Yes,1064.5
+PRT-1009,Elevate Digital,Databricks SQL,Developer,2024-06,1128.26,507.72,No,282.1
+PRT-1009,Elevate Digital,Databricks SQL,Developer,2024-07,4133.0,1859.85,Yes,1033.2
+PRT-1009,Elevate Digital,Databricks SQL,Standard,2024-08,1379.26,620.67,No,344.8
+PRT-1009,Elevate Digital,Databricks SQL,Premium,2024-09,1721.89,774.85,No,430.5
+PRT-1009,Elevate Digital,Databricks SQL,Developer,2024-10,2852.4,1283.58,No,713.1
+PRT-1009,Elevate Digital,Databricks SQL,Enterprise,2024-11,3952.1,1778.44,Yes,988.0
+PRT-1009,Elevate Digital,Databricks SQL,Developer,2024-12,277.42,124.84,No,69.4
+PRT-1009,Elevate Digital,MLflow,Premium,2023-01,130.59,13.06,No,32.6
+PRT-1009,Elevate Digital,MLflow,Enterprise,2023-02,2234.37,223.44,No,558.6
+PRT-1009,Elevate Digital,MLflow,Developer,2023-03,4959.6,495.96,Yes,1239.9
+PRT-1009,Elevate Digital,MLflow,Premium,2023-04,1051.48,105.15,No,262.9
+PRT-1009,Elevate Digital,MLflow,Standard,2023-05,4416.63,441.66,Yes,1104.2
+PRT-1009,Elevate Digital,MLflow,Standard,2023-06,836.94,83.69,No,209.2
+PRT-1009,Elevate Digital,MLflow,Standard,2023-07,512.03,51.2,No,128.0
+PRT-1009,Elevate Digital,MLflow,Standard,2023-08,1289.43,128.94,No,322.4
+PRT-1009,Elevate Digital,MLflow,Premium,2023-09,3339.32,333.93,Yes,834.8
+PRT-1009,Elevate Digital,MLflow,Standard,2023-10,306.35,30.64,No,76.6
+PRT-1009,Elevate Digital,MLflow,Premium,2023-11,3643.64,364.36,Yes,910.9
+PRT-1009,Elevate Digital,MLflow,Enterprise,2023-12,2174.69,217.47,No,543.7
+PRT-1009,Elevate Digital,MLflow,Enterprise,2024-01,3533.31,353.33,Yes,883.3
+PRT-1009,Elevate Digital,MLflow,Enterprise,2024-02,1106.43,110.64,No,276.6
+PRT-1009,Elevate Digital,MLflow,Premium,2024-03,706.86,70.69,No,176.7
+PRT-1009,Elevate Digital,MLflow,Developer,2024-04,2621.25,262.12,No,655.3
+PRT-1009,Elevate Digital,MLflow,Standard,2024-05,95.97,9.6,No,24.0
+PRT-1009,Elevate Digital,MLflow,Developer,2024-06,4094.69,409.47,Yes,1023.7
+PRT-1009,Elevate Digital,MLflow,Developer,2024-07,3485.45,348.55,Yes,871.4
+PRT-1009,Elevate Digital,MLflow,Developer,2024-08,400.6,40.06,No,100.2
+PRT-1009,Elevate Digital,MLflow,Enterprise,2024-09,492.19,49.22,No,123.0
+PRT-1009,Elevate Digital,MLflow,Standard,2024-10,560.85,56.09,No,140.2
+PRT-1009,Elevate Digital,MLflow,Premium,2024-11,4410.9,441.09,Yes,1102.7
+PRT-1009,Elevate Digital,MLflow,Premium,2024-12,1944.47,194.45,No,486.1
+PRT-1009,Elevate Digital,Databricks Runtime,Premium,2023-01,3225.8,1774.19,Yes,806.5
+PRT-1009,Elevate Digital,Databricks Runtime,Enterprise,2023-02,388.64,213.75,No,97.2
+PRT-1009,Elevate Digital,Databricks Runtime,Premium,2023-03,3071.08,1689.09,Yes,767.8
+PRT-1009,Elevate Digital,Databricks Runtime,Premium,2023-04,2228.49,1225.67,No,557.1
+PRT-1009,Elevate Digital,Databricks Runtime,Premium,2023-05,3159.0,1737.45,Yes,789.8
+PRT-1009,Elevate Digital,Databricks Runtime,Developer,2023-06,4603.48,2531.91,Yes,1150.9
+PRT-1009,Elevate Digital,Databricks Runtime,Enterprise,2023-07,4306.81,2368.75,Yes,1076.7
+PRT-1009,Elevate Digital,Databricks Runtime,Premium,2023-08,4488.14,2468.48,Yes,1122.0
+PRT-1009,Elevate Digital,Databricks Runtime,Developer,2023-09,3774.61,2076.04,Yes,943.7
+PRT-1009,Elevate Digital,Databricks Runtime,Developer,2023-10,1790.1,984.56,No,447.5
+PRT-1009,Elevate Digital,Databricks Runtime,Premium,2023-11,1606.79,883.73,No,401.7
+PRT-1009,Elevate Digital,Databricks Runtime,Enterprise,2023-12,1276.54,702.1,No,319.1
+PRT-1009,Elevate Digital,Databricks Runtime,Standard,2024-01,1278.43,703.14,No,319.6
+PRT-1009,Elevate Digital,Databricks Runtime,Enterprise,2024-02,3905.9,2148.25,Yes,976.5
+PRT-1009,Elevate Digital,Databricks Runtime,Standard,2024-03,4247.07,2335.89,Yes,1061.8
+PRT-1009,Elevate Digital,Databricks Runtime,Premium,2024-04,1066.96,586.83,No,266.7
+PRT-1009,Elevate Digital,Databricks Runtime,Standard,2024-05,3751.83,2063.51,Yes,938.0
+PRT-1009,Elevate Digital,Databricks Runtime,Premium,2024-06,3248.54,1786.7,Yes,812.1
+PRT-1009,Elevate Digital,Databricks Runtime,Enterprise,2024-07,2499.69,1374.83,No,624.9
+PRT-1009,Elevate Digital,Databricks Runtime,Enterprise,2024-08,1243.35,683.84,No,310.8
+PRT-1009,Elevate Digital,Databricks Runtime,Enterprise,2024-09,2665.02,1465.76,No,666.3
+PRT-1009,Elevate Digital,Databricks Runtime,Standard,2024-10,4935.07,2714.29,Yes,1233.8
+PRT-1009,Elevate Digital,Databricks Runtime,Developer,2024-11,703.32,386.83,No,175.8
+PRT-1009,Elevate Digital,Databricks Runtime,Premium,2024-12,1858.79,1022.33,No,464.7
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Enterprise,2023-01,1347.82,741.3,No,337.0
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Developer,2023-02,4616.77,2539.22,Yes,1154.2
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Developer,2023-03,2557.72,1406.75,No,639.4
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Developer,2023-04,2146.7,1180.68,No,536.7
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Premium,2023-05,458.02,251.91,No,114.5
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Standard,2023-06,1423.47,782.91,No,355.9
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Premium,2023-07,441.16,242.64,No,110.3
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Premium,2023-08,4872.85,2680.07,Yes,1218.2
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Developer,2023-09,2705.13,1487.82,No,676.3
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Enterprise,2023-10,2952.86,1624.07,No,738.2
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Developer,2023-11,1585.34,871.94,No,396.3
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Premium,2023-12,3663.29,2014.81,Yes,915.8
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Enterprise,2024-01,336.63,185.15,No,84.2
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Enterprise,2024-02,4626.91,2544.8,Yes,1156.7
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Enterprise,2024-03,2294.19,1261.8,No,573.5
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Premium,2024-04,1580.99,869.54,No,395.2
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Premium,2024-05,641.24,352.68,No,160.3
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Premium,2024-06,3522.42,1937.33,Yes,880.6
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Standard,2024-07,2507.24,1378.98,No,626.8
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Standard,2024-08,2638.88,1451.38,No,659.7
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Premium,2024-09,876.47,482.06,No,219.1
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Standard,2024-10,3761.39,2068.76,Yes,940.3
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Enterprise,2024-11,3678.03,2022.92,Yes,919.5
+PRT-1010,TrueNorth Technologies,Databricks Runtime,Enterprise,2024-12,3868.58,2127.72,Yes,967.1
+PRT-1010,TrueNorth Technologies,Workflows,Developer,2023-01,1708.3,256.25,No,427.1
+PRT-1010,TrueNorth Technologies,Workflows,Enterprise,2023-02,1396.3,209.44,No,349.1
+PRT-1010,TrueNorth Technologies,Workflows,Enterprise,2023-03,1351.6,202.74,No,337.9
+PRT-1010,TrueNorth Technologies,Workflows,Standard,2023-04,2505.93,375.89,No,626.5
+PRT-1010,TrueNorth Technologies,Workflows,Premium,2023-05,324.42,48.66,No,81.1
+PRT-1010,TrueNorth Technologies,Workflows,Standard,2023-06,1870.05,280.51,No,467.5
+PRT-1010,TrueNorth Technologies,Workflows,Enterprise,2023-07,3877.98,581.7,Yes,969.5
+PRT-1010,TrueNorth Technologies,Workflows,Enterprise,2023-08,1180.6,177.09,No,295.1
+PRT-1010,TrueNorth Technologies,Workflows,Enterprise,2023-09,267.99,40.2,No,67.0
+PRT-1010,TrueNorth Technologies,Workflows,Developer,2023-10,1260.53,189.08,No,315.1
+PRT-1010,TrueNorth Technologies,Workflows,Premium,2023-11,1851.68,277.75,No,462.9
+PRT-1010,TrueNorth Technologies,Workflows,Enterprise,2023-12,935.86,140.38,No,234.0
+PRT-1010,TrueNorth Technologies,Workflows,Developer,2024-01,2786.68,418.0,No,696.7
+PRT-1010,TrueNorth Technologies,Workflows,Premium,2024-02,1161.35,174.2,No,290.3
+PRT-1010,TrueNorth Technologies,Workflows,Standard,2024-03,2110.47,316.57,No,527.6
+PRT-1010,TrueNorth Technologies,Workflows,Enterprise,2024-04,1392.73,208.91,No,348.2
+PRT-1010,TrueNorth Technologies,Workflows,Enterprise,2024-05,2879.1,431.86,No,719.8
+PRT-1010,TrueNorth Technologies,Workflows,Enterprise,2024-06,2535.1,380.26,No,633.8
+PRT-1010,TrueNorth Technologies,Workflows,Enterprise,2024-07,937.75,140.66,No,234.4
+PRT-1010,TrueNorth Technologies,Workflows,Enterprise,2024-08,4772.69,715.9,Yes,1193.2
+PRT-1010,TrueNorth Technologies,Workflows,Standard,2024-09,4391.11,658.67,Yes,1097.8
+PRT-1010,TrueNorth Technologies,Workflows,Standard,2024-10,3878.96,581.84,Yes,969.7
+PRT-1010,TrueNorth Technologies,Workflows,Developer,2024-11,1670.14,250.52,No,417.5
+PRT-1010,TrueNorth Technologies,Workflows,Premium,2024-12,89.45,13.42,No,22.4
+PRT-1010,TrueNorth Technologies,Databricks SQL,Standard,2023-01,1493.4,672.03,No,373.4
+PRT-1010,TrueNorth Technologies,Databricks SQL,Premium,2023-02,3710.9,1669.9,Yes,927.7
+PRT-1010,TrueNorth Technologies,Databricks SQL,Developer,2023-03,2346.44,1055.9,No,586.6
+PRT-1010,TrueNorth Technologies,Databricks SQL,Premium,2023-04,4989.05,2245.07,Yes,1247.3
+PRT-1010,TrueNorth Technologies,Databricks SQL,Premium,2023-05,3675.69,1654.06,Yes,918.9
+PRT-1010,TrueNorth Technologies,Databricks SQL,Developer,2023-06,795.3,357.88,No,198.8
+PRT-1010,TrueNorth Technologies,Databricks SQL,Standard,2023-07,168.36,75.76,No,42.1
+PRT-1010,TrueNorth Technologies,Databricks SQL,Enterprise,2023-08,3197.91,1439.06,Yes,799.5
+PRT-1010,TrueNorth Technologies,Databricks SQL,Enterprise,2023-09,4757.4,2140.83,Yes,1189.3
+PRT-1010,TrueNorth Technologies,Databricks SQL,Developer,2023-10,3806.7,1713.01,Yes,951.7
+PRT-1010,TrueNorth Technologies,Databricks SQL,Standard,2023-11,4252.58,1913.66,Yes,1063.1
+PRT-1010,TrueNorth Technologies,Databricks SQL,Premium,2023-12,564.55,254.05,No,141.1
+PRT-1010,TrueNorth Technologies,Databricks SQL,Enterprise,2024-01,2128.09,957.64,No,532.0
+PRT-1010,TrueNorth Technologies,Databricks SQL,Premium,2024-02,4864.17,2188.88,Yes,1216.0
+PRT-1010,TrueNorth Technologies,Databricks SQL,Enterprise,2024-03,3572.68,1607.71,Yes,893.2
+PRT-1010,TrueNorth Technologies,Databricks SQL,Premium,2024-04,267.31,120.29,No,66.8
+PRT-1010,TrueNorth Technologies,Databricks SQL,Developer,2024-05,4491.57,2021.21,Yes,1122.9
+PRT-1010,TrueNorth Technologies,Databricks SQL,Standard,2024-06,3519.19,1583.64,Yes,879.8
+PRT-1010,TrueNorth Technologies,Databricks SQL,Enterprise,2024-07,2319.37,1043.72,No,579.8
+PRT-1010,TrueNorth Technologies,Databricks SQL,Premium,2024-08,2924.81,1316.16,No,731.2
+PRT-1010,TrueNorth Technologies,Databricks SQL,Developer,2024-09,3204.22,1441.9,Yes,801.1
+PRT-1010,TrueNorth Technologies,Databricks SQL,Enterprise,2024-10,420.41,189.18,No,105.1
+PRT-1010,TrueNorth Technologies,Databricks SQL,Premium,2024-11,2203.17,991.43,No,550.8
+PRT-1010,TrueNorth Technologies,Databricks SQL,Standard,2024-12,1222.02,549.91,No,305.5
+PRT-1010,TrueNorth Technologies,Unity Catalog,Developer,2023-01,4262.02,1278.61,Yes,1065.5
+PRT-1010,TrueNorth Technologies,Unity Catalog,Standard,2023-02,3518.59,1055.58,Yes,879.6
+PRT-1010,TrueNorth Technologies,Unity Catalog,Standard,2023-03,1624.39,487.32,No,406.1
+PRT-1010,TrueNorth Technologies,Unity Catalog,Premium,2023-04,1206.38,361.91,No,301.6
+PRT-1010,TrueNorth Technologies,Unity Catalog,Enterprise,2023-05,723.75,217.12,No,180.9
+PRT-1010,TrueNorth Technologies,Unity Catalog,Premium,2023-06,819.28,245.78,No,204.8
+PRT-1010,TrueNorth Technologies,Unity Catalog,Standard,2023-07,2275.36,682.61,No,568.8
+PRT-1010,TrueNorth Technologies,Unity Catalog,Standard,2023-08,2062.24,618.67,No,515.6
+PRT-1010,TrueNorth Technologies,Unity Catalog,Premium,2023-09,4824.94,1447.48,Yes,1206.2
+PRT-1010,TrueNorth Technologies,Unity Catalog,Developer,2023-10,2286.99,686.1,No,571.7
+PRT-1010,TrueNorth Technologies,Unity Catalog,Enterprise,2023-11,1361.79,408.54,No,340.4
+PRT-1010,TrueNorth Technologies,Unity Catalog,Standard,2023-12,497.58,149.27,No,124.4
+PRT-1010,TrueNorth Technologies,Unity Catalog,Enterprise,2024-01,4140.61,1242.18,Yes,1035.2
+PRT-1010,TrueNorth Technologies,Unity Catalog,Standard,2024-02,1114.35,334.3,No,278.6
+PRT-1010,TrueNorth Technologies,Unity Catalog,Premium,2024-03,784.2,235.26,No,196.1
+PRT-1010,TrueNorth Technologies,Unity Catalog,Developer,2024-04,4843.58,1453.07,Yes,1210.9
+PRT-1010,TrueNorth Technologies,Unity Catalog,Standard,2024-05,2591.63,777.49,No,647.9
+PRT-1010,TrueNorth Technologies,Unity Catalog,Premium,2024-06,1337.83,401.35,No,334.5
+PRT-1010,TrueNorth Technologies,Unity Catalog,Developer,2024-07,203.86,61.16,No,51.0
+PRT-1010,TrueNorth Technologies,Unity Catalog,Premium,2024-08,4280.28,1284.08,Yes,1070.1
+PRT-1010,TrueNorth Technologies,Unity Catalog,Enterprise,2024-09,518.89,155.67,No,129.7
+PRT-1010,TrueNorth Technologies,Unity Catalog,Premium,2024-10,4029.29,1208.79,Yes,1007.3
+PRT-1010,TrueNorth Technologies,Unity Catalog,Enterprise,2024-11,651.19,195.36,No,162.8
+PRT-1010,TrueNorth Technologies,Unity Catalog,Premium,2024-12,4160.34,1248.1,Yes,1040.1
+PRT-1011,Meridian Data,Delta Lake,Enterprise,2023-01,1892.59,416.37,No,473.1
+PRT-1011,Meridian Data,Delta Lake,Standard,2023-02,2932.5,645.15,No,733.1
+PRT-1011,Meridian Data,Delta Lake,Enterprise,2023-03,4591.27,1010.08,Yes,1147.8
+PRT-1011,Meridian Data,Delta Lake,Enterprise,2023-04,157.91,34.74,No,39.5
+PRT-1011,Meridian Data,Delta Lake,Developer,2023-05,1028.86,226.35,No,257.2
+PRT-1011,Meridian Data,Delta Lake,Enterprise,2023-06,4056.03,892.33,Yes,1014.0
+PRT-1011,Meridian Data,Delta Lake,Standard,2023-07,4530.14,996.63,Yes,1132.5
+PRT-1011,Meridian Data,Delta Lake,Developer,2023-08,656.51,144.43,No,164.1
+PRT-1011,Meridian Data,Delta Lake,Developer,2023-09,300.66,66.15,No,75.2
+PRT-1011,Meridian Data,Delta Lake,Developer,2023-10,4117.34,905.81,Yes,1029.3
+PRT-1011,Meridian Data,Delta Lake,Developer,2023-11,2505.83,551.28,No,626.5
+PRT-1011,Meridian Data,Delta Lake,Premium,2023-12,3431.9,755.02,Yes,858.0
+PRT-1011,Meridian Data,Delta Lake,Premium,2024-01,1802.02,396.44,No,450.5
+PRT-1011,Meridian Data,Delta Lake,Developer,2024-02,1411.16,310.46,No,352.8
+PRT-1011,Meridian Data,Delta Lake,Enterprise,2024-03,4422.95,973.05,Yes,1105.7
+PRT-1011,Meridian Data,Delta Lake,Premium,2024-04,3089.83,679.76,Yes,772.5
+PRT-1011,Meridian Data,Delta Lake,Developer,2024-05,3254.03,715.89,Yes,813.5
+PRT-1011,Meridian Data,Delta Lake,Developer,2024-06,2089.36,459.66,No,522.3
+PRT-1011,Meridian Data,Delta Lake,Standard,2024-07,351.85,77.41,No,88.0
+PRT-1011,Meridian Data,Delta Lake,Developer,2024-08,1945.93,428.1,No,486.5
+PRT-1011,Meridian Data,Delta Lake,Premium,2024-09,1037.32,228.21,No,259.3
+PRT-1011,Meridian Data,Delta Lake,Enterprise,2024-10,3172.23,697.89,Yes,793.1
+PRT-1011,Meridian Data,Delta Lake,Standard,2024-11,4947.55,1088.46,Yes,1236.9
+PRT-1011,Meridian Data,Delta Lake,Developer,2024-12,2424.44,533.38,No,606.1
+PRT-1011,Meridian Data,Unity Catalog,Standard,2023-01,1752.97,525.89,No,438.2
+PRT-1011,Meridian Data,Unity Catalog,Premium,2023-02,1972.49,591.75,No,493.1
+PRT-1011,Meridian Data,Unity Catalog,Premium,2023-03,179.01,53.7,No,44.8
+PRT-1011,Meridian Data,Unity Catalog,Standard,2023-04,195.05,58.52,No,48.8
+PRT-1011,Meridian Data,Unity Catalog,Developer,2023-05,340.03,102.01,No,85.0
+PRT-1011,Meridian Data,Unity Catalog,Premium,2023-06,2670.69,801.21,No,667.7
+PRT-1011,Meridian Data,Unity Catalog,Enterprise,2023-07,4871.2,1461.36,Yes,1217.8
+PRT-1011,Meridian Data,Unity Catalog,Premium,2023-08,1276.89,383.07,No,319.2
+PRT-1011,Meridian Data,Unity Catalog,Enterprise,2023-09,1369.31,410.79,No,342.3
+PRT-1011,Meridian Data,Unity Catalog,Premium,2023-10,3832.05,1149.62,Yes,958.0
+PRT-1011,Meridian Data,Unity Catalog,Developer,2023-11,2899.68,869.9,No,724.9
+PRT-1011,Meridian Data,Unity Catalog,Premium,2023-12,1806.28,541.88,No,451.6
+PRT-1011,Meridian Data,Unity Catalog,Standard,2024-01,921.7,276.51,No,230.4
+PRT-1011,Meridian Data,Unity Catalog,Standard,2024-02,4040.74,1212.22,Yes,1010.2
+PRT-1011,Meridian Data,Unity Catalog,Enterprise,2024-03,4574.2,1372.26,Yes,1143.5
+PRT-1011,Meridian Data,Unity Catalog,Standard,2024-04,3532.09,1059.63,Yes,883.0
+PRT-1011,Meridian Data,Unity Catalog,Premium,2024-05,4740.42,1422.13,Yes,1185.1
+PRT-1011,Meridian Data,Unity Catalog,Premium,2024-06,2837.39,851.22,No,709.3
+PRT-1011,Meridian Data,Unity Catalog,Developer,2024-07,4191.65,1257.49,Yes,1047.9
+PRT-1011,Meridian Data,Unity Catalog,Premium,2024-08,2733.52,820.06,No,683.4
+PRT-1011,Meridian Data,Unity Catalog,Enterprise,2024-09,2477.66,743.3,No,619.4
+PRT-1011,Meridian Data,Unity Catalog,Premium,2024-10,328.03,98.41,No,82.0
+PRT-1011,Meridian Data,Unity Catalog,Developer,2024-11,148.64,44.59,No,37.2
+PRT-1011,Meridian Data,Unity Catalog,Premium,2024-12,53.38,16.01,No,13.3
+PRT-1012,CoreEdge Solutions,MLflow,Standard,2023-01,4597.96,459.8,Yes,1149.5
+PRT-1012,CoreEdge Solutions,MLflow,Premium,2023-02,344.8,34.48,No,86.2
+PRT-1012,CoreEdge Solutions,MLflow,Premium,2023-03,2953.72,295.37,No,738.4
+PRT-1012,CoreEdge Solutions,MLflow,Standard,2023-04,3883.11,388.31,Yes,970.8
+PRT-1012,CoreEdge Solutions,MLflow,Standard,2023-05,4804.77,480.48,Yes,1201.2
+PRT-1012,CoreEdge Solutions,MLflow,Developer,2023-06,3537.46,353.75,Yes,884.4
+PRT-1012,CoreEdge Solutions,MLflow,Standard,2023-07,2950.78,295.08,No,737.7
+PRT-1012,CoreEdge Solutions,MLflow,Premium,2023-08,1543.74,154.37,No,385.9
+PRT-1012,CoreEdge Solutions,MLflow,Developer,2023-09,4880.51,488.05,Yes,1220.1
+PRT-1012,CoreEdge Solutions,MLflow,Developer,2023-10,3969.62,396.96,Yes,992.4
+PRT-1012,CoreEdge Solutions,MLflow,Premium,2023-11,3263.44,326.34,Yes,815.9
+PRT-1012,CoreEdge Solutions,MLflow,Standard,2023-12,3550.56,355.06,Yes,887.6
+PRT-1012,CoreEdge Solutions,MLflow,Premium,2024-01,1155.02,115.5,No,288.8
+PRT-1012,CoreEdge Solutions,MLflow,Standard,2024-02,1923.0,192.3,No,480.8
+PRT-1012,CoreEdge Solutions,MLflow,Enterprise,2024-03,680.37,68.04,No,170.1
+PRT-1012,CoreEdge Solutions,MLflow,Developer,2024-04,4746.5,474.65,Yes,1186.6
+PRT-1012,CoreEdge Solutions,MLflow,Enterprise,2024-05,4261.25,426.12,Yes,1065.3
+PRT-1012,CoreEdge Solutions,MLflow,Standard,2024-06,951.3,95.13,No,237.8
+PRT-1012,CoreEdge Solutions,MLflow,Premium,2024-07,4609.14,460.91,Yes,1152.3
+PRT-1012,CoreEdge Solutions,MLflow,Enterprise,2024-08,3216.25,321.62,Yes,804.1
+PRT-1012,CoreEdge Solutions,MLflow,Premium,2024-09,4686.6,468.66,Yes,1171.7
+PRT-1012,CoreEdge Solutions,MLflow,Enterprise,2024-10,1689.28,168.93,No,422.3
+PRT-1012,CoreEdge Solutions,MLflow,Standard,2024-11,1228.08,122.81,No,307.0
+PRT-1012,CoreEdge Solutions,MLflow,Enterprise,2024-12,881.04,88.1,No,220.3
+PRT-1012,CoreEdge Solutions,Delta Lake,Standard,2023-01,4117.23,905.79,Yes,1029.3
+PRT-1012,CoreEdge Solutions,Delta Lake,Standard,2023-02,2260.82,497.38,No,565.2
+PRT-1012,CoreEdge Solutions,Delta Lake,Enterprise,2023-03,1087.94,239.35,No,272.0
+PRT-1012,CoreEdge Solutions,Delta Lake,Enterprise,2023-04,1784.88,392.67,No,446.2
+PRT-1012,CoreEdge Solutions,Delta Lake,Enterprise,2023-05,3616.05,795.53,Yes,904.0
+PRT-1012,CoreEdge Solutions,Delta Lake,Developer,2023-06,1960.39,431.29,No,490.1
+PRT-1012,CoreEdge Solutions,Delta Lake,Developer,2023-07,4847.05,1066.35,Yes,1211.8
+PRT-1012,CoreEdge Solutions,Delta Lake,Developer,2023-08,2490.76,547.97,No,622.7
+PRT-1012,CoreEdge Solutions,Delta Lake,Developer,2023-09,1788.59,393.49,No,447.1
+PRT-1012,CoreEdge Solutions,Delta Lake,Developer,2023-10,552.07,121.46,No,138.0
+PRT-1012,CoreEdge Solutions,Delta Lake,Premium,2023-11,3954.21,869.93,Yes,988.6
+PRT-1012,CoreEdge Solutions,Delta Lake,Enterprise,2023-12,855.15,188.13,No,213.8
+PRT-1012,CoreEdge Solutions,Delta Lake,Enterprise,2024-01,4006.01,881.32,Yes,1001.5
+PRT-1012,CoreEdge Solutions,Delta Lake,Standard,2024-02,1509.8,332.16,No,377.4
+PRT-1012,CoreEdge Solutions,Delta Lake,Enterprise,2024-03,1342.58,295.37,No,335.6
+PRT-1012,CoreEdge Solutions,Delta Lake,Premium,2024-04,417.29,91.8,No,104.3
+PRT-1012,CoreEdge Solutions,Delta Lake,Premium,2024-05,4445.26,977.96,Yes,1111.3
+PRT-1012,CoreEdge Solutions,Delta Lake,Enterprise,2024-06,3673.33,808.13,Yes,918.3
+PRT-1012,CoreEdge Solutions,Delta Lake,Developer,2024-07,1722.86,379.03,No,430.7
+PRT-1012,CoreEdge Solutions,Delta Lake,Developer,2024-08,3537.3,778.21,Yes,884.3
+PRT-1012,CoreEdge Solutions,Delta Lake,Premium,2024-09,4715.09,1037.32,Yes,1178.8
+PRT-1012,CoreEdge Solutions,Delta Lake,Developer,2024-10,3056.22,672.37,Yes,764.1
+PRT-1012,CoreEdge Solutions,Delta Lake,Enterprise,2024-11,827.66,182.09,No,206.9
+PRT-1012,CoreEdge Solutions,Delta Lake,Premium,2024-12,1688.92,371.56,No,422.2
+PRT-1013,Synapse Consulting,Workflows,Premium,2023-01,1443.54,216.53,No,360.9
+PRT-1013,Synapse Consulting,Workflows,Developer,2023-02,524.78,78.72,No,131.2
+PRT-1013,Synapse Consulting,Workflows,Developer,2023-03,2880.26,432.04,No,720.1
+PRT-1013,Synapse Consulting,Workflows,Standard,2023-04,810.27,121.54,No,202.6
+PRT-1013,Synapse Consulting,Workflows,Enterprise,2023-05,68.89,10.33,No,17.2
+PRT-1013,Synapse Consulting,Workflows,Developer,2023-06,1508.02,226.2,No,377.0
+PRT-1013,Synapse Consulting,Workflows,Enterprise,2023-07,1038.39,155.76,No,259.6
+PRT-1013,Synapse Consulting,Workflows,Standard,2023-08,1074.42,161.16,No,268.6
+PRT-1013,Synapse Consulting,Workflows,Developer,2023-09,4886.44,732.97,Yes,1221.6
+PRT-1013,Synapse Consulting,Workflows,Standard,2023-10,4226.66,634.0,Yes,1056.7
+PRT-1013,Synapse Consulting,Workflows,Developer,2023-11,3935.14,590.27,Yes,983.8
+PRT-1013,Synapse Consulting,Workflows,Standard,2023-12,2471.03,370.65,No,617.8
+PRT-1013,Synapse Consulting,Workflows,Developer,2024-01,501.13,75.17,No,125.3
+PRT-1013,Synapse Consulting,Workflows,Developer,2024-02,965.16,144.77,No,241.3
+PRT-1013,Synapse Consulting,Workflows,Developer,2024-03,1878.54,281.78,No,469.6
+PRT-1013,Synapse Consulting,Workflows,Developer,2024-04,270.85,40.63,No,67.7
+PRT-1013,Synapse Consulting,Workflows,Premium,2024-05,2352.04,352.81,No,588.0
+PRT-1013,Synapse Consulting,Workflows,Enterprise,2024-06,4193.54,629.03,Yes,1048.4
+PRT-1013,Synapse Consulting,Workflows,Enterprise,2024-07,798.1,119.72,No,199.5
+PRT-1013,Synapse Consulting,Workflows,Standard,2024-08,474.25,71.14,No,118.6
+PRT-1013,Synapse Consulting,Workflows,Developer,2024-09,4050.49,607.57,Yes,1012.6
+PRT-1013,Synapse Consulting,Workflows,Premium,2024-10,4854.99,728.25,Yes,1213.7
+PRT-1013,Synapse Consulting,Workflows,Developer,2024-11,2790.33,418.55,No,697.6
+PRT-1013,Synapse Consulting,Workflows,Developer,2024-12,4101.11,615.17,Yes,1025.3
+PRT-1013,Synapse Consulting,Databricks SQL,Developer,2023-01,4829.86,2173.44,Yes,1207.5
+PRT-1013,Synapse Consulting,Databricks SQL,Premium,2023-02,2884.94,1298.22,No,721.2
+PRT-1013,Synapse Consulting,Databricks SQL,Enterprise,2023-03,2407.5,1083.38,No,601.9
+PRT-1013,Synapse Consulting,Databricks SQL,Enterprise,2023-04,2004.28,901.93,No,501.1
+PRT-1013,Synapse Consulting,Databricks SQL,Premium,2023-05,2535.4,1140.93,No,633.9
+PRT-1013,Synapse Consulting,Databricks SQL,Developer,2023-06,645.4,290.43,No,161.3
+PRT-1013,Synapse Consulting,Databricks SQL,Premium,2023-07,905.75,407.59,No,226.4
+PRT-1013,Synapse Consulting,Databricks SQL,Premium,2023-08,4862.22,2188.0,Yes,1215.6
+PRT-1013,Synapse Consulting,Databricks SQL,Developer,2023-09,674.62,303.58,No,168.7
+PRT-1013,Synapse Consulting,Databricks SQL,Developer,2023-10,437.92,197.06,No,109.5
+PRT-1013,Synapse Consulting,Databricks SQL,Premium,2023-11,1049.5,472.28,No,262.4
+PRT-1013,Synapse Consulting,Databricks SQL,Standard,2023-12,4178.84,1880.48,Yes,1044.7
+PRT-1013,Synapse Consulting,Databricks SQL,Enterprise,2024-01,1632.76,734.74,No,408.2
+PRT-1013,Synapse Consulting,Databricks SQL,Developer,2024-02,480.79,216.36,No,120.2
+PRT-1013,Synapse Consulting,Databricks SQL,Standard,2024-03,2782.67,1252.2,No,695.7
+PRT-1013,Synapse Consulting,Databricks SQL,Enterprise,2024-04,2622.46,1180.11,No,655.6
+PRT-1013,Synapse Consulting,Databricks SQL,Developer,2024-05,3943.43,1774.54,Yes,985.9
+PRT-1013,Synapse Consulting,Databricks SQL,Premium,2024-06,606.97,273.14,No,151.7
+PRT-1013,Synapse Consulting,Databricks SQL,Enterprise,2024-07,783.59,352.62,No,195.9
+PRT-1013,Synapse Consulting,Databricks SQL,Enterprise,2024-08,4628.39,2082.78,Yes,1157.1
+PRT-1013,Synapse Consulting,Databricks SQL,Standard,2024-09,3939.44,1772.75,Yes,984.9
+PRT-1013,Synapse Consulting,Databricks SQL,Standard,2024-10,4395.57,1978.01,Yes,1098.9
+PRT-1013,Synapse Consulting,Databricks SQL,Developer,2024-11,1946.07,875.73,No,486.5
+PRT-1013,Synapse Consulting,Databricks SQL,Developer,2024-12,2881.52,1296.68,No,720.4
+PRT-1013,Synapse Consulting,MLflow,Standard,2023-01,235.46,23.55,No,58.9
+PRT-1013,Synapse Consulting,MLflow,Developer,2023-02,2044.72,204.47,No,511.2
+PRT-1013,Synapse Consulting,MLflow,Standard,2023-03,241.97,24.2,No,60.5
+PRT-1013,Synapse Consulting,MLflow,Enterprise,2023-04,3468.04,346.8,Yes,867.0
+PRT-1013,Synapse Consulting,MLflow,Standard,2023-05,3741.46,374.15,Yes,935.4
+PRT-1013,Synapse Consulting,MLflow,Enterprise,2023-06,4490.31,449.03,Yes,1122.6
+PRT-1013,Synapse Consulting,MLflow,Standard,2023-07,1722.44,172.24,No,430.6
+PRT-1013,Synapse Consulting,MLflow,Developer,2023-08,1589.2,158.92,No,397.3
+PRT-1013,Synapse Consulting,MLflow,Enterprise,2023-09,4298.26,429.83,Yes,1074.6
+PRT-1013,Synapse Consulting,MLflow,Premium,2023-10,4863.86,486.39,Yes,1216.0
+PRT-1013,Synapse Consulting,MLflow,Developer,2023-11,715.21,71.52,No,178.8
+PRT-1013,Synapse Consulting,MLflow,Standard,2023-12,3881.45,388.14,Yes,970.4
+PRT-1013,Synapse Consulting,MLflow,Developer,2024-01,1383.63,138.36,No,345.9
+PRT-1013,Synapse Consulting,MLflow,Enterprise,2024-02,3044.65,304.47,Yes,761.2
+PRT-1013,Synapse Consulting,MLflow,Premium,2024-03,980.28,98.03,No,245.1
+PRT-1013,Synapse Consulting,MLflow,Developer,2024-04,4571.49,457.15,Yes,1142.9
+PRT-1013,Synapse Consulting,MLflow,Standard,2024-05,3717.68,371.77,Yes,929.4
+PRT-1013,Synapse Consulting,MLflow,Premium,2024-06,4114.04,411.4,Yes,1028.5
+PRT-1013,Synapse Consulting,MLflow,Developer,2024-07,374.8,37.48,No,93.7
+PRT-1013,Synapse Consulting,MLflow,Enterprise,2024-08,721.47,72.15,No,180.4
+PRT-1013,Synapse Consulting,MLflow,Premium,2024-09,910.0,91.0,No,227.5
+PRT-1013,Synapse Consulting,MLflow,Premium,2024-10,4193.03,419.3,Yes,1048.3
+PRT-1013,Synapse Consulting,MLflow,Enterprise,2024-11,213.7,21.37,No,53.4
+PRT-1013,Synapse Consulting,MLflow,Premium,2024-12,4594.25,459.43,Yes,1148.6
+PRT-1013,Synapse Consulting,Unity Catalog,Developer,2023-01,1406.19,421.86,No,351.5
+PRT-1013,Synapse Consulting,Unity Catalog,Enterprise,2023-02,2550.38,765.11,No,637.6
+PRT-1013,Synapse Consulting,Unity Catalog,Premium,2023-03,3421.81,1026.54,Yes,855.5
+PRT-1013,Synapse Consulting,Unity Catalog,Developer,2023-04,1893.71,568.11,No,473.4
+PRT-1013,Synapse Consulting,Unity Catalog,Developer,2023-05,929.04,278.71,No,232.3
+PRT-1013,Synapse Consulting,Unity Catalog,Standard,2023-06,2955.06,886.52,No,738.8
+PRT-1013,Synapse Consulting,Unity Catalog,Standard,2023-07,1754.03,526.21,No,438.5
+PRT-1013,Synapse Consulting,Unity Catalog,Enterprise,2023-08,3757.36,1127.21,Yes,939.3
+PRT-1013,Synapse Consulting,Unity Catalog,Developer,2023-09,1461.09,438.33,No,365.3
+PRT-1013,Synapse Consulting,Unity Catalog,Premium,2023-10,295.77,88.73,No,73.9
+PRT-1013,Synapse Consulting,Unity Catalog,Premium,2023-11,4292.7,1287.81,Yes,1073.2
+PRT-1013,Synapse Consulting,Unity Catalog,Standard,2023-12,3404.59,1021.38,Yes,851.1
+PRT-1013,Synapse Consulting,Unity Catalog,Enterprise,2024-01,3275.36,982.61,Yes,818.8
+PRT-1013,Synapse Consulting,Unity Catalog,Enterprise,2024-02,4329.92,1298.98,Yes,1082.5
+PRT-1013,Synapse Consulting,Unity Catalog,Premium,2024-03,2396.78,719.03,No,599.2
+PRT-1013,Synapse Consulting,Unity Catalog,Enterprise,2024-04,3254.49,976.35,Yes,813.6
+PRT-1013,Synapse Consulting,Unity Catalog,Standard,2024-05,1157.66,347.3,No,289.4
+PRT-1013,Synapse Consulting,Unity Catalog,Standard,2024-06,3578.07,1073.42,Yes,894.5
+PRT-1013,Synapse Consulting,Unity Catalog,Developer,2024-07,2147.84,644.35,No,537.0
+PRT-1013,Synapse Consulting,Unity Catalog,Developer,2024-08,4265.35,1279.61,Yes,1066.3
+PRT-1013,Synapse Consulting,Unity Catalog,Developer,2024-09,1297.39,389.22,No,324.3
+PRT-1013,Synapse Consulting,Unity Catalog,Developer,2024-10,1545.62,463.69,No,386.4
+PRT-1013,Synapse Consulting,Unity Catalog,Enterprise,2024-11,2943.21,882.96,No,735.8
+PRT-1013,Synapse Consulting,Unity Catalog,Standard,2024-12,2581.99,774.6,No,645.5
+PRT-1014,Horizon AI,MLflow,Standard,2023-01,365.99,36.6,No,91.5
+PRT-1014,Horizon AI,MLflow,Standard,2023-02,3220.94,322.09,Yes,805.2
+PRT-1014,Horizon AI,MLflow,Standard,2023-03,1342.68,134.27,No,335.7
+PRT-1014,Horizon AI,MLflow,Premium,2023-04,982.38,98.24,No,245.6
+PRT-1014,Horizon AI,MLflow,Developer,2023-05,4503.45,450.35,Yes,1125.9
+PRT-1014,Horizon AI,MLflow,Premium,2023-06,3319.63,331.96,Yes,829.9
+PRT-1014,Horizon AI,MLflow,Developer,2023-07,3620.35,362.04,Yes,905.1
+PRT-1014,Horizon AI,MLflow,Standard,2023-08,4987.47,498.75,Yes,1246.9
+PRT-1014,Horizon AI,MLflow,Developer,2023-09,4539.21,453.92,Yes,1134.8
+PRT-1014,Horizon AI,MLflow,Enterprise,2023-10,1971.96,197.2,No,493.0
+PRT-1014,Horizon AI,MLflow,Premium,2023-11,2935.97,293.6,No,734.0
+PRT-1014,Horizon AI,MLflow,Premium,2023-12,1748.68,174.87,No,437.2
+PRT-1014,Horizon AI,MLflow,Developer,2024-01,3447.27,344.73,Yes,861.8
+PRT-1014,Horizon AI,MLflow,Standard,2024-02,4537.31,453.73,Yes,1134.3
+PRT-1014,Horizon AI,MLflow,Premium,2024-03,2561.21,256.12,No,640.3
+PRT-1014,Horizon AI,MLflow,Premium,2024-04,4211.16,421.12,Yes,1052.8
+PRT-1014,Horizon AI,MLflow,Developer,2024-05,1504.23,150.42,No,376.1
+PRT-1014,Horizon AI,MLflow,Standard,2024-06,683.32,68.33,No,170.8
+PRT-1014,Horizon AI,MLflow,Premium,2024-07,3639.67,363.97,Yes,909.9
+PRT-1014,Horizon AI,MLflow,Standard,2024-08,4737.27,473.73,Yes,1184.3
+PRT-1014,Horizon AI,MLflow,Premium,2024-09,3289.45,328.94,Yes,822.4
+PRT-1014,Horizon AI,MLflow,Standard,2024-10,1808.65,180.87,No,452.2
+PRT-1014,Horizon AI,MLflow,Standard,2024-11,2131.34,213.13,No,532.8
+PRT-1014,Horizon AI,MLflow,Standard,2024-12,1889.83,188.98,No,472.5
+PRT-1014,Horizon AI,Databricks Runtime,Enterprise,2023-01,2345.62,1290.09,No,586.4
+PRT-1014,Horizon AI,Databricks Runtime,Enterprise,2023-02,2379.16,1308.54,No,594.8
+PRT-1014,Horizon AI,Databricks Runtime,Premium,2023-03,2387.49,1313.12,No,596.9
+PRT-1014,Horizon AI,Databricks Runtime,Developer,2023-04,2527.36,1390.05,No,631.8
+PRT-1014,Horizon AI,Databricks Runtime,Developer,2023-05,2672.7,1469.99,No,668.2
+PRT-1014,Horizon AI,Databricks Runtime,Premium,2023-06,317.61,174.69,No,79.4
+PRT-1014,Horizon AI,Databricks Runtime,Premium,2023-07,729.96,401.48,No,182.5
+PRT-1014,Horizon AI,Databricks Runtime,Developer,2023-08,1746.22,960.42,No,436.6
+PRT-1014,Horizon AI,Databricks Runtime,Premium,2023-09,758.96,417.43,No,189.7
+PRT-1014,Horizon AI,Databricks Runtime,Developer,2023-10,3905.76,2148.17,Yes,976.4
+PRT-1014,Horizon AI,Databricks Runtime,Premium,2023-11,1696.52,933.09,No,424.1
+PRT-1014,Horizon AI,Databricks Runtime,Enterprise,2023-12,1601.4,880.77,No,400.4
+PRT-1014,Horizon AI,Databricks Runtime,Standard,2024-01,73.33,40.33,No,18.3
+PRT-1014,Horizon AI,Databricks Runtime,Premium,2024-02,1086.44,597.54,No,271.6
+PRT-1014,Horizon AI,Databricks Runtime,Premium,2024-03,2902.58,1596.42,No,725.6
+PRT-1014,Horizon AI,Databricks Runtime,Enterprise,2024-04,2473.41,1360.38,No,618.4
+PRT-1014,Horizon AI,Databricks Runtime,Developer,2024-05,690.56,379.81,No,172.6
+PRT-1014,Horizon AI,Databricks Runtime,Developer,2024-06,3185.76,1752.17,Yes,796.4
+PRT-1014,Horizon AI,Databricks Runtime,Developer,2024-07,2173.68,1195.52,No,543.4
+PRT-1014,Horizon AI,Databricks Runtime,Enterprise,2024-08,1947.42,1071.08,No,486.9
+PRT-1014,Horizon AI,Databricks Runtime,Standard,2024-09,2692.22,1480.72,No,673.1
+PRT-1014,Horizon AI,Databricks Runtime,Standard,2024-10,4752.84,2614.06,Yes,1188.2
+PRT-1014,Horizon AI,Databricks Runtime,Premium,2024-11,3796.4,2088.02,Yes,949.1
+PRT-1014,Horizon AI,Databricks Runtime,Enterprise,2024-12,138.68,76.27,No,34.7
+PRT-1014,Horizon AI,Unity Catalog,Premium,2023-01,3152.1,945.63,Yes,788.0
+PRT-1014,Horizon AI,Unity Catalog,Standard,2023-02,1170.02,351.01,No,292.5
+PRT-1014,Horizon AI,Unity Catalog,Enterprise,2023-03,1594.86,478.46,No,398.7
+PRT-1014,Horizon AI,Unity Catalog,Standard,2023-04,1948.57,584.57,No,487.1
+PRT-1014,Horizon AI,Unity Catalog,Enterprise,2023-05,876.75,263.02,No,219.2
+PRT-1014,Horizon AI,Unity Catalog,Standard,2023-06,1526.1,457.83,No,381.5
+PRT-1014,Horizon AI,Unity Catalog,Standard,2023-07,2306.84,692.05,No,576.7
+PRT-1014,Horizon AI,Unity Catalog,Premium,2023-08,2196.64,658.99,No,549.2
+PRT-1014,Horizon AI,Unity Catalog,Developer,2023-09,1746.53,523.96,No,436.6
+PRT-1014,Horizon AI,Unity Catalog,Premium,2023-10,1828.29,548.49,No,457.1
+PRT-1014,Horizon AI,Unity Catalog,Developer,2023-11,866.17,259.85,No,216.5
+PRT-1014,Horizon AI,Unity Catalog,Premium,2023-12,144.67,43.4,No,36.2
+PRT-1014,Horizon AI,Unity Catalog,Premium,2024-01,3649.49,1094.85,Yes,912.4
+PRT-1014,Horizon AI,Unity Catalog,Enterprise,2024-02,1095.39,328.62,No,273.8
+PRT-1014,Horizon AI,Unity Catalog,Premium,2024-03,2968.98,890.69,No,742.2
+PRT-1014,Horizon AI,Unity Catalog,Enterprise,2024-04,659.65,197.89,No,164.9
+PRT-1014,Horizon AI,Unity Catalog,Standard,2024-05,1907.2,572.16,No,476.8
+PRT-1014,Horizon AI,Unity Catalog,Enterprise,2024-06,3867.69,1160.31,Yes,966.9
+PRT-1014,Horizon AI,Unity Catalog,Enterprise,2024-07,2989.92,896.98,No,747.5
+PRT-1014,Horizon AI,Unity Catalog,Enterprise,2024-08,3326.75,998.02,Yes,831.7
+PRT-1014,Horizon AI,Unity Catalog,Enterprise,2024-09,288.76,86.63,No,72.2
+PRT-1014,Horizon AI,Unity Catalog,Developer,2024-10,2113.04,633.91,No,528.3
+PRT-1014,Horizon AI,Unity Catalog,Standard,2024-11,661.8,198.54,No,165.4
+PRT-1014,Horizon AI,Unity Catalog,Premium,2024-12,2398.26,719.48,No,599.6
+PRT-1015,Catalyst Cloud,Workflows,Enterprise,2023-01,1540.53,231.08,No,385.1
+PRT-1015,Catalyst Cloud,Workflows,Standard,2023-02,3329.29,499.39,Yes,832.3
+PRT-1015,Catalyst Cloud,Workflows,Premium,2023-03,3132.85,469.93,Yes,783.2
+PRT-1015,Catalyst Cloud,Workflows,Enterprise,2023-04,2123.19,318.48,No,530.8
+PRT-1015,Catalyst Cloud,Workflows,Enterprise,2023-05,2582.34,387.35,No,645.6
+PRT-1015,Catalyst Cloud,Workflows,Enterprise,2023-06,1449.4,217.41,No,362.4
+PRT-1015,Catalyst Cloud,Workflows,Premium,2023-07,2513.81,377.07,No,628.5
+PRT-1015,Catalyst Cloud,Workflows,Premium,2023-08,3900.9,585.13,Yes,975.2
+PRT-1015,Catalyst Cloud,Workflows,Developer,2023-09,1821.71,273.26,No,455.4
+PRT-1015,Catalyst Cloud,Workflows,Enterprise,2023-10,1511.99,226.8,No,378.0
+PRT-1015,Catalyst Cloud,Workflows,Premium,2023-11,2763.29,414.49,No,690.8
+PRT-1015,Catalyst Cloud,Workflows,Developer,2023-12,3456.61,518.49,Yes,864.2
+PRT-1015,Catalyst Cloud,Workflows,Enterprise,2024-01,1686.49,252.97,No,421.6
+PRT-1015,Catalyst Cloud,Workflows,Enterprise,2024-02,113.11,16.97,No,28.3
+PRT-1015,Catalyst Cloud,Workflows,Developer,2024-03,4539.06,680.86,Yes,1134.8
+PRT-1015,Catalyst Cloud,Workflows,Enterprise,2024-04,788.27,118.24,No,197.1
+PRT-1015,Catalyst Cloud,Workflows,Enterprise,2024-05,3908.65,586.3,Yes,977.2
+PRT-1015,Catalyst Cloud,Workflows,Enterprise,2024-06,3631.64,544.75,Yes,907.9
+PRT-1015,Catalyst Cloud,Workflows,Premium,2024-07,4528.66,679.3,Yes,1132.2
+PRT-1015,Catalyst Cloud,Workflows,Standard,2024-08,2310.92,346.64,No,577.7
+PRT-1015,Catalyst Cloud,Workflows,Enterprise,2024-09,1357.42,203.61,No,339.4
+PRT-1015,Catalyst Cloud,Workflows,Premium,2024-10,544.05,81.61,No,136.0
+PRT-1015,Catalyst Cloud,Workflows,Standard,2024-11,4377.0,656.55,Yes,1094.2
+PRT-1015,Catalyst Cloud,Workflows,Standard,2024-12,1833.06,274.96,No,458.3
+PRT-1015,Catalyst Cloud,Databricks Runtime,Enterprise,2023-01,2158.68,1187.27,No,539.7
+PRT-1015,Catalyst Cloud,Databricks Runtime,Enterprise,2023-02,520.24,286.13,No,130.1
+PRT-1015,Catalyst Cloud,Databricks Runtime,Premium,2023-03,97.88,53.83,No,24.5
+PRT-1015,Catalyst Cloud,Databricks Runtime,Premium,2023-04,3333.61,1833.49,Yes,833.4
+PRT-1015,Catalyst Cloud,Databricks Runtime,Developer,2023-05,1676.87,922.28,No,419.2
+PRT-1015,Catalyst Cloud,Databricks Runtime,Standard,2023-06,4777.69,2627.73,Yes,1194.4
+PRT-1015,Catalyst Cloud,Databricks Runtime,Enterprise,2023-07,4398.45,2419.15,Yes,1099.6
+PRT-1015,Catalyst Cloud,Databricks Runtime,Standard,2023-08,1894.48,1041.96,No,473.6
+PRT-1015,Catalyst Cloud,Databricks Runtime,Developer,2023-09,955.2,525.36,No,238.8
+PRT-1015,Catalyst Cloud,Databricks Runtime,Developer,2023-10,2031.24,1117.18,No,507.8
+PRT-1015,Catalyst Cloud,Databricks Runtime,Developer,2023-11,1395.57,767.56,No,348.9
+PRT-1015,Catalyst Cloud,Databricks Runtime,Developer,2023-12,3465.02,1905.76,Yes,866.3
+PRT-1015,Catalyst Cloud,Databricks Runtime,Premium,2024-01,4009.5,2205.23,Yes,1002.4
+PRT-1015,Catalyst Cloud,Databricks Runtime,Enterprise,2024-02,609.63,335.3,No,152.4
+PRT-1015,Catalyst Cloud,Databricks Runtime,Premium,2024-03,4908.77,2699.82,Yes,1227.2
+PRT-1015,Catalyst Cloud,Databricks Runtime,Developer,2024-04,563.38,309.86,No,140.8
+PRT-1015,Catalyst Cloud,Databricks Runtime,Developer,2024-05,4021.21,2211.67,Yes,1005.3
+PRT-1015,Catalyst Cloud,Databricks Runtime,Developer,2024-06,947.24,520.98,No,236.8
+PRT-1015,Catalyst Cloud,Databricks Runtime,Enterprise,2024-07,3906.86,2148.77,Yes,976.7
+PRT-1015,Catalyst Cloud,Databricks Runtime,Premium,2024-08,4319.75,2375.86,Yes,1079.9
+PRT-1015,Catalyst Cloud,Databricks Runtime,Developer,2024-09,2441.24,1342.68,No,610.3
+PRT-1015,Catalyst Cloud,Databricks Runtime,Developer,2024-10,609.04,334.97,No,152.3
+PRT-1015,Catalyst Cloud,Databricks Runtime,Enterprise,2024-11,2231.41,1227.28,No,557.9
+PRT-1015,Catalyst Cloud,Databricks Runtime,Standard,2024-12,1344.98,739.74,No,336.2
+PRT-1016,Apex Innovations,Workflows,Premium,2023-01,4348.24,652.24,Yes,1087.1
+PRT-1016,Apex Innovations,Workflows,Standard,2023-02,4890.58,733.59,Yes,1222.6
+PRT-1016,Apex Innovations,Workflows,Enterprise,2023-03,2619.54,392.93,No,654.9
+PRT-1016,Apex Innovations,Workflows,Premium,2023-04,2192.6,328.89,No,548.1
+PRT-1016,Apex Innovations,Workflows,Developer,2023-05,2435.55,365.33,No,608.9
+PRT-1016,Apex Innovations,Workflows,Enterprise,2023-06,785.84,117.88,No,196.5
+PRT-1016,Apex Innovations,Workflows,Premium,2023-07,107.64,16.15,No,26.9
+PRT-1016,Apex Innovations,Workflows,Developer,2023-08,2552.56,382.88,No,638.1
+PRT-1016,Apex Innovations,Workflows,Premium,2023-09,4266.76,640.01,Yes,1066.7
+PRT-1016,Apex Innovations,Workflows,Developer,2023-10,420.58,63.09,No,105.1
+PRT-1016,Apex Innovations,Workflows,Standard,2023-11,1637.14,245.57,No,409.3
+PRT-1016,Apex Innovations,Workflows,Enterprise,2023-12,4852.22,727.83,Yes,1213.1
+PRT-1016,Apex Innovations,Workflows,Developer,2024-01,2559.3,383.9,No,639.8
+PRT-1016,Apex Innovations,Workflows,Premium,2024-02,2046.22,306.93,No,511.6
+PRT-1016,Apex Innovations,Workflows,Developer,2024-03,440.21,66.03,No,110.1
+PRT-1016,Apex Innovations,Workflows,Developer,2024-04,4016.24,602.44,Yes,1004.1
+PRT-1016,Apex Innovations,Workflows,Developer,2024-05,485.7,72.85,No,121.4
+PRT-1016,Apex Innovations,Workflows,Enterprise,2024-06,2262.99,339.45,No,565.7
+PRT-1016,Apex Innovations,Workflows,Enterprise,2024-07,4904.32,735.65,Yes,1226.1
+PRT-1016,Apex Innovations,Workflows,Developer,2024-08,558.08,83.71,No,139.5
+PRT-1016,Apex Innovations,Workflows,Enterprise,2024-09,227.37,34.11,No,56.8
+PRT-1016,Apex Innovations,Workflows,Standard,2024-10,4138.25,620.74,Yes,1034.6
+PRT-1016,Apex Innovations,Workflows,Premium,2024-11,4456.05,668.41,Yes,1114.0
+PRT-1016,Apex Innovations,Workflows,Developer,2024-12,3290.25,493.54,Yes,822.6
+PRT-1017,Luminary Tech,MLflow,Standard,2023-01,4229.37,422.94,Yes,1057.3
+PRT-1017,Luminary Tech,MLflow,Developer,2023-02,2822.75,282.28,No,705.7
+PRT-1017,Luminary Tech,MLflow,Standard,2023-03,3597.46,359.75,Yes,899.4
+PRT-1017,Luminary Tech,MLflow,Enterprise,2023-04,3593.77,359.38,Yes,898.4
+PRT-1017,Luminary Tech,MLflow,Premium,2023-05,532.31,53.23,No,133.1
+PRT-1017,Luminary Tech,MLflow,Standard,2023-06,60.87,6.09,No,15.2
+PRT-1017,Luminary Tech,MLflow,Standard,2023-07,4157.93,415.79,Yes,1039.5
+PRT-1017,Luminary Tech,MLflow,Standard,2023-08,2761.07,276.11,No,690.3
+PRT-1017,Luminary Tech,MLflow,Enterprise,2023-09,3525.38,352.54,Yes,881.3
+PRT-1017,Luminary Tech,MLflow,Developer,2023-10,4489.54,448.95,Yes,1122.4
+PRT-1017,Luminary Tech,MLflow,Developer,2023-11,745.22,74.52,No,186.3
+PRT-1017,Luminary Tech,MLflow,Premium,2023-12,579.46,57.95,No,144.9
+PRT-1017,Luminary Tech,MLflow,Developer,2024-01,978.34,97.83,No,244.6
+PRT-1017,Luminary Tech,MLflow,Premium,2024-02,1117.17,111.72,No,279.3
+PRT-1017,Luminary Tech,MLflow,Enterprise,2024-03,3598.1,359.81,Yes,899.5
+PRT-1017,Luminary Tech,MLflow,Enterprise,2024-04,3797.89,379.79,Yes,949.5
+PRT-1017,Luminary Tech,MLflow,Enterprise,2024-05,4636.8,463.68,Yes,1159.2
+PRT-1017,Luminary Tech,MLflow,Developer,2024-06,3872.12,387.21,Yes,968.0
+PRT-1017,Luminary Tech,MLflow,Premium,2024-07,2314.07,231.41,No,578.5
+PRT-1017,Luminary Tech,MLflow,Enterprise,2024-08,4821.08,482.11,Yes,1205.3
+PRT-1017,Luminary Tech,MLflow,Enterprise,2024-09,2675.3,267.53,No,668.8
+PRT-1017,Luminary Tech,MLflow,Developer,2024-10,2788.47,278.85,No,697.1
+PRT-1017,Luminary Tech,MLflow,Developer,2024-11,4202.14,420.21,Yes,1050.5
+PRT-1017,Luminary Tech,MLflow,Premium,2024-12,4625.64,462.56,Yes,1156.4
+PRT-1017,Luminary Tech,Databricks Runtime,Premium,2023-01,3474.5,1910.98,Yes,868.6
+PRT-1017,Luminary Tech,Databricks Runtime,Premium,2023-02,3665.95,2016.27,Yes,916.5
+PRT-1017,Luminary Tech,Databricks Runtime,Standard,2023-03,562.59,309.42,No,140.6
+PRT-1017,Luminary Tech,Databricks Runtime,Developer,2023-04,2545.35,1399.94,No,636.3
+PRT-1017,Luminary Tech,Databricks Runtime,Premium,2023-05,2122.39,1167.31,No,530.6
+PRT-1017,Luminary Tech,Databricks Runtime,Standard,2023-06,1404.3,772.37,No,351.1
+PRT-1017,Luminary Tech,Databricks Runtime,Developer,2023-07,4853.93,2669.66,Yes,1213.5
+PRT-1017,Luminary Tech,Databricks Runtime,Premium,2023-08,4033.74,2218.56,Yes,1008.4
+PRT-1017,Luminary Tech,Databricks Runtime,Standard,2023-09,2093.09,1151.2,No,523.3
+PRT-1017,Luminary Tech,Databricks Runtime,Standard,2023-10,4223.22,2322.77,Yes,1055.8
+PRT-1017,Luminary Tech,Databricks Runtime,Premium,2023-11,3573.78,1965.58,Yes,893.4
+PRT-1017,Luminary Tech,Databricks Runtime,Standard,2023-12,1044.4,574.42,No,261.1
+PRT-1017,Luminary Tech,Databricks Runtime,Premium,2024-01,3448.73,1896.8,Yes,862.2
+PRT-1017,Luminary Tech,Databricks Runtime,Premium,2024-02,4907.61,2699.19,Yes,1226.9
+PRT-1017,Luminary Tech,Databricks Runtime,Standard,2024-03,2544.27,1399.35,No,636.1
+PRT-1017,Luminary Tech,Databricks Runtime,Standard,2024-04,3566.25,1961.44,Yes,891.6
+PRT-1017,Luminary Tech,Databricks Runtime,Developer,2024-05,2833.29,1558.31,No,708.3
+PRT-1017,Luminary Tech,Databricks Runtime,Standard,2024-06,3387.51,1863.13,Yes,846.9
+PRT-1017,Luminary Tech,Databricks Runtime,Developer,2024-07,4393.51,2416.43,Yes,1098.4
+PRT-1017,Luminary Tech,Databricks Runtime,Enterprise,2024-08,4051.11,2228.11,Yes,1012.8
+PRT-1017,Luminary Tech,Databricks Runtime,Premium,2024-09,175.1,96.31,No,43.8
+PRT-1017,Luminary Tech,Databricks Runtime,Enterprise,2024-10,312.67,171.97,No,78.2
+PRT-1017,Luminary Tech,Databricks Runtime,Premium,2024-11,1039.52,571.74,No,259.9
+PRT-1017,Luminary Tech,Databricks Runtime,Standard,2024-12,4918.49,2705.17,Yes,1229.6
+PRT-1017,Luminary Tech,Delta Lake,Enterprise,2023-01,774.82,170.46,No,193.7
+PRT-1017,Luminary Tech,Delta Lake,Standard,2023-02,3468.44,763.06,Yes,867.1
+PRT-1017,Luminary Tech,Delta Lake,Enterprise,2023-03,1059.8,233.16,No,264.9
+PRT-1017,Luminary Tech,Delta Lake,Developer,2023-04,1825.48,401.61,No,456.4
+PRT-1017,Luminary Tech,Delta Lake,Premium,2023-05,557.28,122.6,No,139.3
+PRT-1017,Luminary Tech,Delta Lake,Developer,2023-06,3724.94,819.49,Yes,931.2
+PRT-1017,Luminary Tech,Delta Lake,Standard,2023-07,1226.1,269.74,No,306.5
+PRT-1017,Luminary Tech,Delta Lake,Enterprise,2023-08,3480.03,765.61,Yes,870.0
+PRT-1017,Luminary Tech,Delta Lake,Developer,2023-09,4636.1,1019.94,Yes,1159.0
+PRT-1017,Luminary Tech,Delta Lake,Standard,2023-10,2112.0,464.64,No,528.0
+PRT-1017,Luminary Tech,Delta Lake,Enterprise,2023-11,4830.87,1062.79,Yes,1207.7
+PRT-1017,Luminary Tech,Delta Lake,Standard,2023-12,114.18,25.12,No,28.5
+PRT-1017,Luminary Tech,Delta Lake,Developer,2024-01,1055.28,232.16,No,263.8
+PRT-1017,Luminary Tech,Delta Lake,Standard,2024-02,4158.42,914.85,Yes,1039.6
+PRT-1017,Luminary Tech,Delta Lake,Premium,2024-03,3787.78,833.31,Yes,946.9
+PRT-1017,Luminary Tech,Delta Lake,Premium,2024-04,3891.93,856.22,Yes,973.0
+PRT-1017,Luminary Tech,Delta Lake,Premium,2024-05,1506.18,331.36,No,376.5
+PRT-1017,Luminary Tech,Delta Lake,Enterprise,2024-06,4918.09,1081.98,Yes,1229.5
+PRT-1017,Luminary Tech,Delta Lake,Premium,2024-07,975.53,214.62,No,243.9
+PRT-1017,Luminary Tech,Delta Lake,Enterprise,2024-08,3688.64,811.5,Yes,922.2
+PRT-1017,Luminary Tech,Delta Lake,Developer,2024-09,1917.13,421.77,No,479.3
+PRT-1017,Luminary Tech,Delta Lake,Standard,2024-10,1431.61,314.95,No,357.9
+PRT-1017,Luminary Tech,Delta Lake,Standard,2024-11,693.83,152.64,No,173.5
+PRT-1017,Luminary Tech,Delta Lake,Developer,2024-12,77.94,17.15,No,19.5
+PRT-1018,Stellar Systems,Databricks Runtime,Enterprise,2023-01,4646.71,2555.69,Yes,1161.7
+PRT-1018,Stellar Systems,Databricks Runtime,Standard,2023-02,3879.62,2133.79,Yes,969.9
+PRT-1018,Stellar Systems,Databricks Runtime,Standard,2023-03,2478.23,1363.03,No,619.6
+PRT-1018,Stellar Systems,Databricks Runtime,Standard,2023-04,410.76,225.92,No,102.7
+PRT-1018,Stellar Systems,Databricks Runtime,Premium,2023-05,2650.71,1457.89,No,662.7
+PRT-1018,Stellar Systems,Databricks Runtime,Premium,2023-06,2627.0,1444.85,No,656.8
+PRT-1018,Stellar Systems,Databricks Runtime,Developer,2023-07,2108.86,1159.87,No,527.2
+PRT-1018,Stellar Systems,Databricks Runtime,Premium,2023-08,505.13,277.82,No,126.3
+PRT-1018,Stellar Systems,Databricks Runtime,Standard,2023-09,4422.81,2432.55,Yes,1105.7
+PRT-1018,Stellar Systems,Databricks Runtime,Standard,2023-10,1688.78,928.83,No,422.2
+PRT-1018,Stellar Systems,Databricks Runtime,Developer,2023-11,1131.3,622.22,No,282.8
+PRT-1018,Stellar Systems,Databricks Runtime,Enterprise,2023-12,4983.32,2740.83,Yes,1245.8
+PRT-1018,Stellar Systems,Databricks Runtime,Standard,2024-01,617.87,339.83,No,154.5
+PRT-1018,Stellar Systems,Databricks Runtime,Premium,2024-02,2256.05,1240.83,No,564.0
+PRT-1018,Stellar Systems,Databricks Runtime,Standard,2024-03,4796.54,2638.1,Yes,1199.1
+PRT-1018,Stellar Systems,Databricks Runtime,Enterprise,2024-04,1937.79,1065.78,No,484.4
+PRT-1018,Stellar Systems,Databricks Runtime,Standard,2024-05,1960.09,1078.05,No,490.0
+PRT-1018,Stellar Systems,Databricks Runtime,Standard,2024-06,172.29,94.76,No,43.1
+PRT-1018,Stellar Systems,Databricks Runtime,Developer,2024-07,2595.83,1427.71,No,649.0
+PRT-1018,Stellar Systems,Databricks Runtime,Standard,2024-08,2459.68,1352.82,No,614.9
+PRT-1018,Stellar Systems,Databricks Runtime,Premium,2024-09,4496.49,2473.07,Yes,1124.1
+PRT-1018,Stellar Systems,Databricks Runtime,Enterprise,2024-10,1635.55,899.55,No,408.9
+PRT-1018,Stellar Systems,Databricks Runtime,Premium,2024-11,4743.65,2609.01,Yes,1185.9
+PRT-1018,Stellar Systems,Databricks Runtime,Enterprise,2024-12,4859.56,2672.76,Yes,1214.9
+PRT-1018,Stellar Systems,Delta Lake,Premium,2023-01,3153.32,693.73,Yes,788.3
+PRT-1018,Stellar Systems,Delta Lake,Premium,2023-02,3368.16,741.0,Yes,842.0
+PRT-1018,Stellar Systems,Delta Lake,Developer,2023-03,4331.51,952.93,Yes,1082.9
+PRT-1018,Stellar Systems,Delta Lake,Premium,2023-04,4186.54,921.04,Yes,1046.6
+PRT-1018,Stellar Systems,Delta Lake,Developer,2023-05,2711.88,596.61,No,678.0
+PRT-1018,Stellar Systems,Delta Lake,Enterprise,2023-06,3250.48,715.11,Yes,812.6
+PRT-1018,Stellar Systems,Delta Lake,Premium,2023-07,3747.11,824.36,Yes,936.8
+PRT-1018,Stellar Systems,Delta Lake,Standard,2023-08,167.58,36.87,No,41.9
+PRT-1018,Stellar Systems,Delta Lake,Enterprise,2023-09,237.54,52.26,No,59.4
+PRT-1018,Stellar Systems,Delta Lake,Standard,2023-10,318.63,70.1,No,79.7
+PRT-1018,Stellar Systems,Delta Lake,Premium,2023-11,2812.52,618.75,No,703.1
+PRT-1018,Stellar Systems,Delta Lake,Developer,2023-12,4559.38,1003.06,Yes,1139.8
+PRT-1018,Stellar Systems,Delta Lake,Developer,2024-01,1970.76,433.57,No,492.7
+PRT-1018,Stellar Systems,Delta Lake,Enterprise,2024-02,2193.47,482.56,No,548.4
+PRT-1018,Stellar Systems,Delta Lake,Enterprise,2024-03,1978.03,435.17,No,494.5
+PRT-1018,Stellar Systems,Delta Lake,Enterprise,2024-04,2697.43,593.43,No,674.4
+PRT-1018,Stellar Systems,Delta Lake,Enterprise,2024-05,3792.0,834.24,Yes,948.0
+PRT-1018,Stellar Systems,Delta Lake,Enterprise,2024-06,3519.37,774.26,Yes,879.8
+PRT-1018,Stellar Systems,Delta Lake,Enterprise,2024-07,1820.62,400.54,No,455.2
+PRT-1018,Stellar Systems,Delta Lake,Standard,2024-08,1484.69,326.63,No,371.2
+PRT-1018,Stellar Systems,Delta Lake,Standard,2024-09,3052.5,671.55,Yes,763.1
+PRT-1018,Stellar Systems,Delta Lake,Developer,2024-10,3838.11,844.38,Yes,959.5
+PRT-1018,Stellar Systems,Delta Lake,Enterprise,2024-11,1938.0,426.36,No,484.5
+PRT-1018,Stellar Systems,Delta Lake,Premium,2024-12,2396.24,527.17,No,599.1
+PRT-1019,Vanguard IT,Workflows,Standard,2023-01,3994.01,599.1,Yes,998.5
+PRT-1019,Vanguard IT,Workflows,Premium,2023-02,4802.66,720.4,Yes,1200.7
+PRT-1019,Vanguard IT,Workflows,Standard,2023-03,1525.38,228.81,No,381.3
+PRT-1019,Vanguard IT,Workflows,Enterprise,2023-04,4789.09,718.36,Yes,1197.3
+PRT-1019,Vanguard IT,Workflows,Premium,2023-05,2789.94,418.49,No,697.5
+PRT-1019,Vanguard IT,Workflows,Enterprise,2023-06,660.01,99.0,No,165.0
+PRT-1019,Vanguard IT,Workflows,Developer,2023-07,2884.96,432.74,No,721.2
+PRT-1019,Vanguard IT,Workflows,Enterprise,2023-08,2708.9,406.33,No,677.2
+PRT-1019,Vanguard IT,Workflows,Standard,2023-09,1558.22,233.73,No,389.6
+PRT-1019,Vanguard IT,Workflows,Premium,2023-10,1098.1,164.71,No,274.5
+PRT-1019,Vanguard IT,Workflows,Premium,2023-11,846.72,127.01,No,211.7
+PRT-1019,Vanguard IT,Workflows,Standard,2023-12,3103.58,465.54,Yes,775.9
+PRT-1019,Vanguard IT,Workflows,Premium,2024-01,1011.91,151.79,No,253.0
+PRT-1019,Vanguard IT,Workflows,Enterprise,2024-02,3371.34,505.7,Yes,842.8
+PRT-1019,Vanguard IT,Workflows,Developer,2024-03,4264.37,639.66,Yes,1066.1
+PRT-1019,Vanguard IT,Workflows,Enterprise,2024-04,3241.14,486.17,Yes,810.3
+PRT-1019,Vanguard IT,Workflows,Enterprise,2024-05,1488.73,223.31,No,372.2
+PRT-1019,Vanguard IT,Workflows,Premium,2024-06,1290.9,193.64,No,322.7
+PRT-1019,Vanguard IT,Workflows,Developer,2024-07,3641.67,546.25,Yes,910.4
+PRT-1019,Vanguard IT,Workflows,Standard,2024-08,4760.12,714.02,Yes,1190.0
+PRT-1019,Vanguard IT,Workflows,Premium,2024-09,684.66,102.7,No,171.2
+PRT-1019,Vanguard IT,Workflows,Enterprise,2024-10,545.22,81.78,No,136.3
+PRT-1019,Vanguard IT,Workflows,Standard,2024-11,4505.59,675.84,Yes,1126.4
+PRT-1019,Vanguard IT,Workflows,Standard,2024-12,2455.01,368.25,No,613.8
+PRT-1019,Vanguard IT,Unity Catalog,Standard,2023-01,3100.9,930.27,Yes,775.2
+PRT-1019,Vanguard IT,Unity Catalog,Premium,2023-02,3482.62,1044.79,Yes,870.7
+PRT-1019,Vanguard IT,Unity Catalog,Standard,2023-03,2849.48,854.84,No,712.4
+PRT-1019,Vanguard IT,Unity Catalog,Developer,2023-04,4048.11,1214.43,Yes,1012.0
+PRT-1019,Vanguard IT,Unity Catalog,Standard,2023-05,884.77,265.43,No,221.2
+PRT-1019,Vanguard IT,Unity Catalog,Premium,2023-06,1268.57,380.57,No,317.1
+PRT-1019,Vanguard IT,Unity Catalog,Developer,2023-07,3575.39,1072.62,Yes,893.8
+PRT-1019,Vanguard IT,Unity Catalog,Standard,2023-08,1419.57,425.87,No,354.9
+PRT-1019,Vanguard IT,Unity Catalog,Standard,2023-09,714.81,214.44,No,178.7
+PRT-1019,Vanguard IT,Unity Catalog,Developer,2023-10,4395.53,1318.66,Yes,1098.9
+PRT-1019,Vanguard IT,Unity Catalog,Standard,2023-11,2254.52,676.36,No,563.6
+PRT-1019,Vanguard IT,Unity Catalog,Enterprise,2023-12,2460.51,738.15,No,615.1
+PRT-1019,Vanguard IT,Unity Catalog,Enterprise,2024-01,920.06,276.02,No,230.0
+PRT-1019,Vanguard IT,Unity Catalog,Premium,2024-02,4216.88,1265.06,Yes,1054.2
+PRT-1019,Vanguard IT,Unity Catalog,Premium,2024-03,4461.92,1338.58,Yes,1115.5
+PRT-1019,Vanguard IT,Unity Catalog,Enterprise,2024-04,1353.01,405.9,No,338.3
+PRT-1019,Vanguard IT,Unity Catalog,Enterprise,2024-05,3650.76,1095.23,Yes,912.7
+PRT-1019,Vanguard IT,Unity Catalog,Enterprise,2024-06,4255.46,1276.64,Yes,1063.9
+PRT-1019,Vanguard IT,Unity Catalog,Developer,2024-07,4072.58,1221.77,Yes,1018.1
+PRT-1019,Vanguard IT,Unity Catalog,Premium,2024-08,3857.54,1157.26,Yes,964.4
+PRT-1019,Vanguard IT,Unity Catalog,Standard,2024-09,4536.2,1360.86,Yes,1134.0
+PRT-1019,Vanguard IT,Unity Catalog,Developer,2024-10,2740.17,822.05,No,685.0
+PRT-1019,Vanguard IT,Unity Catalog,Premium,2024-11,3286.85,986.05,Yes,821.7
+PRT-1019,Vanguard IT,Unity Catalog,Premium,2024-12,1860.8,558.24,No,465.2
